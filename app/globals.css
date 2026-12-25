@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica Neue", Helvetica, Arial, "Noto Sans Arabic", "Geeza Pro", "Segoe UI", Tahoma, sans-serif;
+
+  --color-cream: #fdfaf3;
+  --color-sand: #f5efe2;
+  --color-line: #ebe5d8;
+  /* Outline of form fields: 3:1 against white and cream. */
+  --color-field: #8f897c;
+  --color-ink: #111111;
+  --color-muted: #5b5a63;
+
+  --color-royal: #2541ff;
+  --color-royal-deep: #1a30d1;
+  --color-royal-soft: #ebeeff;
+  --color-violet: #6a4bee;
+
+  /* Orange fails AA with white text, so it always carries black text. Orange-coloured text uses ember-ink. */
+  --color-ember: #ff6b2c;
+  --color-ember-soft: #ffeee5;
+  --color-ember-ink: #a83a08;
+
+  --color-good: #0a6e44;
+  --color-good-soft: #e4f4ec;
+
+  --radius-card: 24px;
+  --shadow-card: 0 1px 2px rgb(17 17 17 / 0.03), 0 14px 36px -18px rgb(38 30 10 / 0.16);
+  --shadow-lift: 0 2px 4px rgb(17 17 17 / 0.04), 0 24px 48px -20px rgb(38 30 10 / 0.26);
+}
+
+@layer base {
+  html { background: var(--color-cream); color: var(--color-ink); -webkit-text-size-adjust: 100%; }
+  body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+  button, summary { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  :focus-visible { outline: 3px solid var(--color-royal); outline-offset: 2px; }
+  h1, h2, h3 { text-wrap: balance; }
+  [dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] p { letter-spacing: 0; }
+  dialog { margin: auto; color: inherit; }
+  dialog::backdrop { background: rgb(17 17 17 / 0.45); }
+}
+
+@utility card {
+  background: #fff;
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+
+@utility hero-gradient {
+  background:
+    radial-gradient(90% 140% at 100% 0%, var(--glow, #7f63fa) 0%, transparent 55%),
+    linear-gradient(100deg, #2541ff 0%, #4148fb 45%, #6a4bee 100%);
+  /* The glow is lighter only on wide screens, on the side that holds no text. */
+  @media (width >= 64rem) { --glow: #a48bff; }
+  [dir="rtl"] & {
+    background:
+      radial-gradient(90% 140% at 0% 0%, var(--glow, #7f63fa) 0%, transparent 55%),
+      linear-gradient(-100deg, #2541ff 0%, #4148fb 45%, #6a4bee 100%);
+  }
+}
+
+@utility skeleton {
+  background: linear-gradient(100deg, #f1ebde 30%, #faf6ec 50%, #f1ebde 70%);
+  background-size: 220% 100%;
+  animation: shimmer 1.4s linear infinite;
+  border-radius: 12px;
+}
+@keyframes shimmer { from { background-position: 180% 0; } to { background-position: -40% 0; } }
+
+@utility flip-rtl {
+  [dir="rtl"] & { transform: scaleX(-1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+
+.recharts-surface:focus, .recharts-wrapper :focus { outline: none; }
+.recharts-wrapper:focus-within { outline: 3px solid var(--color-royal); outline-offset: 4px; border-radius: 12px; }
+
+@page { size: A4; margin: 12mm; }
+@media print {
+  html, body { background: #fff; }
+  body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .card { box-shadow: none; border: 1px solid var(--color-line); border-radius: 14px; }
+  .avoid-break { break-inside: avoid; }
+  /* Charts keep their on-screen pixel size, so scale the drawing to the paper. */
+  .recharts-responsive-container { width: 100% !important; height: auto !important; min-width: 0 !important; }
+  .recharts-responsive-container > div, .recharts-wrapper { width: 100% !important; height: auto !important; max-height: none !important; overflow: visible !important; }
+  .recharts-surface { width: 100% !important; height: auto !important; }
+}

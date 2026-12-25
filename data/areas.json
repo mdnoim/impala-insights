@@ -1,0 +1,4525 @@
+[
+ {
+  "id": "al-reem",
+  "aliases": [
+   "al reem island",
+   "reem island"
+  ],
+  "name": {
+   "en": "Al Reem Island",
+   "ar": "جزيرة الريم"
+  },
+  "city": "abu-dhabi",
+  "avgPpsf": {
+   "apartment": 1650,
+   "villa": 1480
+  },
+  "rentalYieldPct": {
+   "apartment": 6.8,
+   "villa": 5.4
+  },
+  "nightlyRateByBeds": [
+   255,
+   355,
+   525,
+   765,
+   1190,
+   1870,
+   2720
+  ],
+  "occupancyPct": 71,
+  "serviceChargePerSqft": 16,
+  "growthAssumptionPct": 3.5,
+  "demandScore": 8.4,
+  "history": {
+   "apartment": [
+    {
+     "month": "2024-01",
+     "ppsf": 1303
+    },
+    {
+     "month": "2024-02",
+     "ppsf": 1322
+    },
+    {
+     "month": "2024-03",
+     "ppsf": 1335
+    },
+    {
+     "month": "2024-04",
+     "ppsf": 1334
+    },
+    {
+     "month": "2024-05",
+     "ppsf": 1365
+    },
+    {
+     "month": "2024-06",
+     "ppsf": 1371
+    },
+    {
+     "month": "2024-07",
+     "ppsf": 1364
+    },
+    {
+     "month": "2024-08",
+     "ppsf": 1386
+    },
+    {
+     "month": "2024-09",
+     "ppsf": 1378
+    },
+    {
+     "month": "2024-10",
+     "ppsf": 1405
+    },
+    {
+     "month": "2024-11",
+     "ppsf": 1410
+    },
+    {
+     "month": "2024-12",
+     "ppsf": 1393
+    },
+    {
+     "month": "2025-01",
+     "ppsf": 1405
+    },
+    {
+     "month": "2025-02",
+     "ppsf": 1413
+    },
+    {
+     "month": "2025-03",
+     "ppsf": 1416
+    },
+    {
+     "month": "2025-04",
+     "ppsf": 1439
+    },
+    {
+     "month": "2025-05",
+     "ppsf": 1448
+    },
+    {
+     "month": "2025-06",
+     "ppsf": 1446
+    },
+    {
+     "month": "2025-07",
+     "ppsf": 1463
+    },
+    {
+     "month": "2025-08",
+     "ppsf": 1473
+    },
+    {
+     "month": "2025-09",
+     "ppsf": 1494
+    },
+    {
+     "month": "2025-10",
+     "ppsf": 1507
+    },
+    {
+     "month": "2025-11",
+     "ppsf": 1527
+    },
+    {
+     "month": "2025-12",
+     "ppsf": 1525
+    },
+    {
+     "month": "2026-01",
+     "ppsf": 1553
+    },
+    {
+     "month": "2026-02",
+     "ppsf": 1558
+    },
+    {
+     "month": "2026-03",
+     "ppsf": 1565
+    },
+    {
+     "month": "2026-04",
+     "ppsf": 1587
+    },
+    {
+     "month": "2026-05",
+     "ppsf": 1590
+    },
+    {
+     "month": "2026-06",
+     "ppsf": 1602
+    },
+    {
+     "month": "2026-07",
+     "ppsf": 1605
+    },
+    {
+     "month": "2026-08",
+     "ppsf": 1615
+    },
+    {
+     "month": "2026-09",
+     "ppsf": 1623
+    },
+    {
+     "month": "2026-10",
+     "ppsf": 1622
+    },
+    {
+     "month": "2026-11",
+     "ppsf": 1633
+    },
+    {
+     "month": "2026-12",
+     "ppsf": 1650
+    }
+   ],
+   "villa": [
+    {
+     "month": "2024-01",
+     "ppsf": 1209
+    },
+    {
+     "month": "2024-02",
+     "ppsf": 1211
+    },
+    {
+     "month": "2024-03",
+     "ppsf": 1212
+    },
+    {
+     "month": "2024-04",
+     "ppsf": 1215
+    },
+    {
+     "month": "2024-05",
+     "ppsf": 1218
+    },
+    {
+     "month": "2024-06",
+     "ppsf": 1235
+    },
+    {
+     "month": "2024-07",
+     "ppsf": 1234
+    },
+    {
+     "month": "2024-08",
+     "ppsf": 1244
+    },
+    {
+     "month": "2024-09",
+     "ppsf": 1252
+    },
+    {
+     "month": "2024-10",
+     "ppsf": 1269
+    },
+    {
+     "month": "2024-11",
+     "ppsf": 1268
+    },
+    {
+     "month": "2024-12",
+     "ppsf": 1284
+    },
+    {
+     "month": "2025-01",
+     "ppsf": 1292
+    },
+    {
+     "month": "2025-02",
+     "ppsf": 1299
+    },
+    {
+     "month": "2025-03",
+     "ppsf": 1319
+    },
+    {
+     "month": "2025-04",
+     "ppsf": 1318
+    },
+    {
+     "month": "2025-05",
+     "ppsf": 1328
+    },
+    {
+     "month": "2025-06",
+     "ppsf": 1346
+    },
+    {
+     "month": "2025-07",
+     "ppsf": 1340
+    },
+    {
+     "month": "2025-08",
+     "ppsf": 1361
+    },
+    {
+     "month": "2025-09",
+     "ppsf": 1361
+    },
+    {
+     "month": "2025-10",
+     "ppsf": 1353
+    },
+    {
+     "month": "2025-11",
+     "ppsf": 1380
+    },
+    {
+     "month": "2025-12",
+     "ppsf": 1363
+    },
+    {
+     "month": "2026-01",
+     "ppsf": 1384
+    },
+    {
+     "month": "2026-02",
+     "ppsf": 1375
+    },
+    {
+     "month": "2026-03",
+     "ppsf": 1395
+    },
+    {
+     "month": "2026-04",
+     "ppsf": 1398
+    },
+    {
+     "month": "2026-05",
+     "ppsf": 1413
+    },
+    {
+     "month": "2026-06",
+     "ppsf": 1423
+    },
+    {
+     "month": "2026-07",
+     "ppsf": 1430
+    },
+    {
+     "month": "2026-08",
+     "ppsf": 1429
+    },
+    {
+     "month": "2026-09",
+     "ppsf": 1456
+    },
+    {
+     "month": "2026-10",
+     "ppsf": 1465
+    },
+    {
+     "month": "2026-11",
+     "ppsf": 1476
+    },
+    {
+     "month": "2026-12",
+     "ppsf": 1480
+    }
+   ]
+  },
+  "amenities": [
+   {
+    "type": "mall",
+    "name": {
+     "en": "Reem Mall",
+     "ar": "ريم مول"
+    },
+    "minutes": 6
+   },
+   {
+    "type": "school",
+    "name": {
+     "en": "Repton Abu Dhabi",
+     "ar": "مدرسة ريبتون أبوظبي"
+    },
+    "minutes": 6
+   },
+   {
+    "type": "business",
+    "name": {
+     "en": "ADGM, Al Maryah Island",
+     "ar": "سوق أبوظبي العالمي، جزيرة الماريه"
+    },
+    "minutes": 8
+   },
+   {
+    "type": "park",
+    "name": {
+     "en": "Reem Central Park",
+     "ar": "حديقة الريم المركزية"
+    },
+    "minutes": 5
+   },
+   {
+    "type": "hospital",
+    "name": {
+     "en": "Cleveland Clinic Abu Dhabi",
+     "ar": "كليفلاند كلينك أبوظبي"
+    },
+    "minutes": 9
+   },
+   {
+    "type": "airport",
+    "name": {
+     "en": "Zayed International Airport",
+     "ar": "مطار زايد الدولي"
+    },
+    "minutes": 27
+   }
+  ],
+  "riskNote": {
+   "en": "Many towers offer similar layouts here, so tenants can compare easily. Finishing and view matter for rent.",
+   "ar": "تتشابه وحدات كثيرة في أبراج الجزيرة، لذا يقارن المستأجرون بسهولة. جودة التشطيب والإطلالة تؤثران في الإيجار."
+  }
+ },
+ {
+  "id": "yas",
+  "aliases": [
+   "yas island"
+  ],
+  "name": {
+   "en": "Yas Island",
+   "ar": "جزيرة ياس"
+  },
+  "city": "abu-dhabi",
+  "avgPpsf": {
+   "apartment": 2100,
+   "villa": 1750
+  },
+  "rentalYieldPct": {
+   "apartment": 6.4,
+   "villa": 5
+  },
+  "nightlyRateByBeds": [
+   330,
+   460,
+   680,
+   990,
+   1540,
+   2420,
+   3520
+  ],
+  "occupancyPct": 74,
+  "serviceChargePerSqft": 17,
+  "growthAssumptionPct": 4.2,
+  "demandScore": 8.8,
+  "history": {
+   "apartment": [
+    {
+     "month": "2024-01",
+     "ppsf": 1569
+    },
+    {
+     "month": "2024-02",
+     "ppsf": 1581
+    },
+    {
+     "month": "2024-03",
+     "ppsf": 1599
+    },
+    {
+     "month": "2024-04",
+     "ppsf": 1612
+    },
+    {
+     "month": "2024-05",
+     "ppsf": 1649
+    },
+    {
+     "month": "2024-06",
+     "ppsf": 1657
+    },
+    {
+     "month": "2024-07",
+     "ppsf": 1668
+    },
+    {
+     "month": "2024-08",
+     "ppsf": 1678
+    },
+    {
+     "month": "2024-09",
+     "ppsf": 1684
+    },
+    {
+     "month": "2024-10",
+     "ppsf": 1703
+    },
+    {
+     "month": "2024-11",
+     "ppsf": 1716
+    },
+    {
+     "month": "2024-12",
+     "ppsf": 1708
+    },
+    {
+     "month": "2025-01",
+     "ppsf": 1731
+    },
+    {
+     "month": "2025-02",
+     "ppsf": 1724
+    },
+    {
+     "month": "2025-03",
+     "ppsf": 1751
+    },
+    {
+     "month": "2025-04",
+     "ppsf": 1762
+    },
+    {
+     "month": "2025-05",
+     "ppsf": 1781
+    },
+    {
+     "month": "2025-06",
+     "ppsf": 1787
+    },
+    {
+     "month": "2025-07",
+     "ppsf": 1821
+    },
+    {
+     "month": "2025-08",
+     "ppsf": 1840
+    },
+    {
+     "month": "2025-09",
+     "ppsf": 1860
+    },
+    {
+     "month": "2025-10",
+     "ppsf": 1861
+    },
+    {
+     "month": "2025-11",
+     "ppsf": 1908
+    },
+    {
+     "month": "2025-12",
+     "ppsf": 1909
+    },
+    {
+     "month": "2026-01",
+     "ppsf": 1934
+    },
+    {
+     "month": "2026-02",
+     "ppsf": 1942
+    },
+    {
+     "month": "2026-03",
+     "ppsf": 1971
+    },
+    {
+     "month": "2026-04",
+     "ppsf": 1969
+    },
+    {
+     "month": "2026-05",
+     "ppsf": 1972
+    },
+    {
+     "month": "2026-06",
+     "ppsf": 2005
+    },
+    {
+     "month": "2026-07",
+     "ppsf": 2015
+    },
+    {
+     "month": "2026-08",
+     "ppsf": 2032
+    },
+    {
+     "month": "2026-09",
+     "ppsf": 2028
+    },
+    {
+     "month": "2026-10",
+     "ppsf": 2049
+    },
+    {
+     "month": "2026-11",
+     "ppsf": 2074
+    },
+    {
+     "month": "2026-12",
+     "ppsf": 2100
+    }
+   ],
+   "villa": [
+    {
+     "month": "2024-01",
+     "ppsf": 1352
+    },
+    {
+     "month": "2024-02",
+     "ppsf": 1347
+    },
+    {
+     "month": "2024-03",
+     "ppsf": 1350
+    },
+    {
+     "month": "2024-04",
+     "ppsf": 1366
+    },
+    {
+     "month": "2024-05",
+     "ppsf": 1371
+    },
+    {
+     "month": "2024-06",
+     "ppsf": 1392
+    },
+    {
+     "month": "2024-07",
+     "ppsf": 1383
+    },
+    {
+     "month": "2024-08",
+     "ppsf": 1407
+    },
+    {
+     "month": "2024-09",
+     "ppsf": 1430
+    },
+    {
+     "month": "2024-10",
+     "ppsf": 1439
+    },
+    {
+     "month": "2024-11",
+     "ppsf": 1444
+    },
+    {
+     "month": "2024-12",
+     "ppsf": 1446
+    },
+    {
+     "month": "2025-01",
+     "ppsf": 1461
+    },
+    {
+     "month": "2025-02",
+     "ppsf": 1481
+    },
+    {
+     "month": "2025-03",
+     "ppsf": 1495
+    },
+    {
+     "month": "2025-04",
+     "ppsf": 1503
+    },
+    {
+     "month": "2025-05",
+     "ppsf": 1521
+    },
+    {
+     "month": "2025-06",
+     "ppsf": 1547
+    },
+    {
+     "month": "2025-07",
+     "ppsf": 1549
+    },
+    {
+     "month": "2025-08",
+     "ppsf": 1549
+    },
+    {
+     "month": "2025-09",
+     "ppsf": 1571
+    },
+    {
+     "month": "2025-10",
+     "ppsf": 1578
+    },
+    {
+     "month": "2025-11",
+     "ppsf": 1570
+    },
+    {
+     "month": "2025-12",
+     "ppsf": 1582
+    },
+    {
+     "month": "2026-01",
+     "ppsf": 1600
+    },
+    {
+     "month": "2026-02",
+     "ppsf": 1621
+    },
+    {
+     "month": "2026-03",
+     "ppsf": 1633
+    },
+    {
+     "month": "2026-04",
+     "ppsf": 1644
+    },
+    {
+     "month": "2026-05",
+     "ppsf": 1662
+    },
+    {
+     "month": "2026-06",
+     "ppsf": 1660
+    },
+    {
+     "month": "2026-07",
+     "ppsf": 1675
+    },
+    {
+     "month": "2026-08",
+     "ppsf": 1709
+    },
+    {
+     "month": "2026-09",
+     "ppsf": 1698
+    },
+    {
+     "month": "2026-10",
+     "ppsf": 1727
+    },
+    {
+     "month": "2026-11",
+     "ppsf": 1747
+    },
+    {
+     "month": "2026-12",
+     "ppsf": 1750
+    }
+   ]
+  },
+  "amenities": [
+   {
+    "type": "leisure",
+    "name": {
+     "en": "Ferrari World & Yas Waterworld",
+     "ar": "عالم فيراري وياس ووتروورلد"
+    },
+    "minutes": 6
+   },
+   {
+    "type": "mall",
+    "name": {
+     "en": "Yas Mall",
+     "ar": "ياس مول"
+    },
+    "minutes": 6
+   },
+   {
+    "type": "beach",
+    "name": {
+     "en": "Yas Beach",
+     "ar": "شاطئ ياس"
+    },
+    "minutes": 8
+   },
+   {
+    "type": "school",
+    "name": {
+     "en": "West Yas Academy",
+     "ar": "أكاديمية غرب ياس"
+    },
+    "minutes": 8
+   },
+   {
+    "type": "golf",
+    "name": {
+     "en": "Yas Links",
+     "ar": "ياس لينكس"
+    },
+    "minutes": 8
+   },
+   {
+    "type": "airport",
+    "name": {
+     "en": "Zayed International Airport",
+     "ar": "مطار زايد الدولي"
+    },
+    "minutes": 12
+   }
+  ],
+  "riskNote": {
+   "en": "Holiday demand follows the events calendar, so nightly rates can drop in the summer months.",
+   "ar": "يرتبط الطلب السياحي بموسم الفعاليات، لذا قد تنخفض أسعار الليلة في أشهر الصيف."
+  }
+ },
+ {
+  "id": "saadiyat",
+  "aliases": [
+   "saadiyat island",
+   "al saadiyat island"
+  ],
+  "name": {
+   "en": "Saadiyat Island",
+   "ar": "جزيرة السعديات"
+  },
+  "city": "abu-dhabi",
+  "avgPpsf": {
+   "apartment": 2850,
+   "villa": 2050
+  },
+  "rentalYieldPct": {
+   "apartment": 5.2,
+   "villa": 4.4
+  },
+  "nightlyRateByBeds": [
+   450,
+   630,
+   930,
+   1350,
+   2100,
+   3300,
+   4800
+  ],
+  "occupancyPct": 69,
+  "serviceChargePerSqft": 21,
+  "growthAssumptionPct": 4.5,
+  "demandScore": 9,
+  "history": {
+   "apartment": [
+    {
+     "month": "2024-01",
+     "ppsf": 2058
+    },
+    {
+     "month": "2024-02",
+     "ppsf": 2097
+    },
+    {
+     "month": "2024-03",
+     "ppsf": 2121
+    },
+    {
+     "month": "2024-04",
+     "ppsf": 2117
+    },
+    {
+     "month": "2024-05",
+     "ppsf": 2164
+    },
+    {
+     "month": "2024-06",
+     "ppsf": 2173
+    },
+    {
+     "month": "2024-07",
+     "ppsf": 2174
+    },
+    {
+     "month": "2024-08",
+     "ppsf": 2205
+    },
+    {
+     "month": "2024-09",
+     "ppsf": 2231
+    },
+    {
+     "month": "2024-10",
+     "ppsf": 2238
+    },
+    {
+     "month": "2024-11",
+     "ppsf": 2263
+    },
+    {
+     "month": "2024-12",
+     "ppsf": 2268
+    },
+    {
+     "month": "2025-01",
+     "ppsf": 2267
+    },
+    {
+     "month": "2025-02",
+     "ppsf": 2318
+    },
+    {
+     "month": "2025-03",
+     "ppsf": 2341
+    },
+    {
+     "month": "2025-04",
+     "ppsf": 2373
+    },
+    {
+     "month": "2025-05",
+     "ppsf": 2366
+    },
+    {
+     "month": "2025-06",
+     "ppsf": 2425
+    },
+    {
+     "month": "2025-07",
+     "ppsf": 2444
+    },
+    {
+     "month": "2025-08",
+     "ppsf": 2474
+    },
+    {
+     "month": "2025-09",
+     "ppsf": 2493
+    },
+    {
+     "month": "2025-10",
+     "ppsf": 2518
+    },
+    {
+     "month": "2025-11",
+     "ppsf": 2563
+    },
+    {
+     "month": "2025-12",
+     "ppsf": 2566
+    },
+    {
+     "month": "2026-01",
+     "ppsf": 2586
+    },
+    {
+     "month": "2026-02",
+     "ppsf": 2595
+    },
+    {
+     "month": "2026-03",
+     "ppsf": 2612
+    },
+    {
+     "month": "2026-04",
+     "ppsf": 2664
+    },
+    {
+     "month": "2026-05",
+     "ppsf": 2667
+    },
+    {
+     "month": "2026-06",
+     "ppsf": 2686
+    },
+    {
+     "month": "2026-07",
+     "ppsf": 2707
+    },
+    {
+     "month": "2026-08",
+     "ppsf": 2733
+    },
+    {
+     "month": "2026-09",
+     "ppsf": 2757
+    },
+    {
+     "month": "2026-10",
+     "ppsf": 2766
+    },
+    {
+     "month": "2026-11",
+     "ppsf": 2812
+    },
+    {
+     "month": "2026-12",
+     "ppsf": 2850
+    }
+   ],
+   "villa": [
+    {
+     "month": "2024-01",
+     "ppsf": 1502
+    },
+    {
+     "month": "2024-02",
+     "ppsf": 1514
+    },
+    {
+     "month": "2024-03",
+     "ppsf": 1547
+    },
+    {
+     "month": "2024-04",
+     "ppsf": 1551
+    },
+    {
+     "month": "2024-05",
+     "ppsf": 1557
+    },
+    {
+     "month": "2024-06",
+     "ppsf": 1582
+    },
+    {
+     "month": "2024-07",
+     "ppsf": 1592
+    },
+    {
+     "month": "2024-08",
+     "ppsf": 1604
+    },
+    {
+     "month": "2024-09",
+     "ppsf": 1615
+    },
+    {
+     "month": "2024-10",
+     "ppsf": 1641
+    },
+    {
+     "month": "2024-11",
+     "ppsf": 1653
+    },
+    {
+     "month": "2024-12",
+     "ppsf": 1666
+    },
+    {
+     "month": "2025-01",
+     "ppsf": 1689
+    },
+    {
+     "month": "2025-02",
+     "ppsf": 1694
+    },
+    {
+     "month": "2025-03",
+     "ppsf": 1728
+    },
+    {
+     "month": "2025-04",
+     "ppsf": 1749
+    },
+    {
+     "month": "2025-05",
+     "ppsf": 1743
+    },
+    {
+     "month": "2025-06",
+     "ppsf": 1778
+    },
+    {
+     "month": "2025-07",
+     "ppsf": 1791
+    },
+    {
+     "month": "2025-08",
+     "ppsf": 1793
+    },
+    {
+     "month": "2025-09",
+     "ppsf": 1813
+    },
+    {
+     "month": "2025-10",
+     "ppsf": 1805
+    },
+    {
+     "month": "2025-11",
+     "ppsf": 1816
+    },
+    {
+     "month": "2025-12",
+     "ppsf": 1833
+    },
+    {
+     "month": "2026-01",
+     "ppsf": 1846
+    },
+    {
+     "month": "2026-02",
+     "ppsf": 1871
+    },
+    {
+     "month": "2026-03",
+     "ppsf": 1871
+    },
+    {
+     "month": "2026-04",
+     "ppsf": 1890
+    },
+    {
+     "month": "2026-05",
+     "ppsf": 1912
+    },
+    {
+     "month": "2026-06",
+     "ppsf": 1927
+    },
+    {
+     "month": "2026-07",
+     "ppsf": 1951
+    },
+    {
+     "month": "2026-08",
+     "ppsf": 1992
+    },
+    {
+     "month": "2026-09",
+     "ppsf": 2000
+    },
+    {
+     "month": "2026-10",
+     "ppsf": 2018
+    },
+    {
+     "month": "2026-11",
+     "ppsf": 2048
+    },
+    {
+     "month": "2026-12",
+     "ppsf": 2050
+    }
+   ]
+  },
+  "amenities": [
+   {
+    "type": "culture",
+    "name": {
+     "en": "Louvre Abu Dhabi",
+     "ar": "اللوفر أبوظبي"
+    },
+    "minutes": 6
+   },
+   {
+    "type": "beach",
+    "name": {
+     "en": "Saadiyat Beach",
+     "ar": "شاطئ السعديات"
+    },
+    "minutes": 5
+   },
+   {
+    "type": "school",
+    "name": {
+     "en": "Cranleigh Abu Dhabi",
+     "ar": "مدرسة كرانلي أبوظبي"
+    },
+    "minutes": 6
+   },
+   {
+    "type": "school",
+    "name": {
+     "en": "NYU Abu Dhabi",
+     "ar": "جامعة نيويورك أبوظبي"
+    },
+    "minutes": 7
+   },
+   {
+    "type": "golf",
+    "name": {
+     "en": "Saadiyat Beach Golf Club",
+     "ar": "نادي شاطئ السعديات للجولف"
+    },
+    "minutes": 6
+   },
+   {
+    "type": "airport",
+    "name": {
+     "en": "Zayed International Airport",
+     "ar": "مطار زايد الدولي"
+    },
+    "minutes": 24
+   }
+  ],
+  "riskNote": {
+   "en": "Entry prices are high, which holds the rental yield below other islands. Returns rely more on price growth.",
+   "ar": "أسعار الدخول مرتفعة، ما يجعل العائد الإيجاري أقل من الجزر الأخرى. تعتمد العوائد أكثر على نمو السعر."
+  }
+ },
+ {
+  "id": "hudayriyat",
+  "aliases": [
+   "al hudayriat island",
+   "hudayriyat island",
+   "al hudayriyat island"
+  ],
+  "name": {
+   "en": "Al Hudayriyat Island",
+   "ar": "جزيرة الحديريات"
+  },
+  "city": "abu-dhabi",
+  "avgPpsf": {
+   "apartment": 2050,
+   "villa": 1300
+  },
+  "rentalYieldPct": {
+   "apartment": 5.3,
+   "villa": 4.6
+  },
+  "nightlyRateByBeds": [
+   300,
+   420,
+   620,
+   900,
+   1400,
+   2200,
+   3200
+  ],
+  "occupancyPct": 62,
+  "serviceChargePerSqft": 18,
+  "growthAssumptionPct": 4,
+  "demandScore": 7.6,
+  "history": {
+   "apartment": [
+    {
+     "month": "2024-01",
+     "ppsf": 1576
+    },
+    {
+     "month": "2024-02",
+     "ppsf": 1591
+    },
+    {
+     "month": "2024-03",
+     "ppsf": 1605
+    },
+    {
+     "month": "2024-04",
+     "ppsf": 1610
+    },
+    {
+     "month": "2024-05",
+     "ppsf": 1640
+    },
+    {
+     "month": "2024-06",
+     "ppsf": 1642
+    },
+    {
+     "month": "2024-07",
+     "ppsf": 1657
+    },
+    {
+     "month": "2024-08",
+     "ppsf": 1659
+    },
+    {
+     "month": "2024-09",
+     "ppsf": 1659
+    },
+    {
+     "month": "2024-10",
+     "ppsf": 1676
+    },
+    {
+     "month": "2024-11",
+     "ppsf": 1696
+    },
+    {
+     "month": "2024-12",
+     "ppsf": 1707
+    },
+    {
+     "month": "2025-01",
+     "ppsf": 1709
+    },
+    {
+     "month": "2025-02",
+     "ppsf": 1726
+    },
+    {
+     "month": "2025-03",
+     "ppsf": 1728
+    },
+    {
+     "month": "2025-04",
+     "ppsf": 1760
+    },
+    {
+     "month": "2025-05",
+     "ppsf": 1756
+    },
+    {
+     "month": "2025-06",
+     "ppsf": 1802
+    },
+    {
+     "month": "2025-07",
+     "ppsf": 1791
+    },
+    {
+     "month": "2025-08",
+     "ppsf": 1811
+    },
+    {
+     "month": "2025-09",
+     "ppsf": 1846
+    },
+    {
+     "month": "2025-10",
+     "ppsf": 1843
+    },
+    {
+     "month": "2025-11",
+     "ppsf": 1857
+    },
+    {
+     "month": "2025-12",
+     "ppsf": 1889
+    },
+    {
+     "month": "2026-01",
+     "ppsf": 1888
+    },
+    {
+     "month": "2026-02",
+     "ppsf": 1923
+    },
+    {
+     "month": "2026-03",
+     "ppsf": 1915
+    },
+    {
+     "month": "2026-04",
+     "ppsf": 1918
+    },
+    {
+     "month": "2026-05",
+     "ppsf": 1948
+    },
+    {
+     "month": "2026-06",
+     "ppsf": 1939
+    },
+    {
+     "month": "2026-07",
+     "ppsf": 1954
+    },
+    {
+     "month": "2026-08",
+     "ppsf": 1971
+    },
+    {
+     "month": "2026-09",
+     "ppsf": 2005
+    },
+    {
+     "month": "2026-10",
+     "ppsf": 1991
+    },
+    {
+     "month": "2026-11",
+     "ppsf": 2028
+    },
+    {
+     "month": "2026-12",
+     "ppsf": 2050
+    }
+   ],
+   "villa": [
+    {
+     "month": "2024-01",
+     "ppsf": 1007
+    },
+    {
+     "month": "2024-02",
+     "ppsf": 1024
+    },
+    {
+     "month": "2024-03",
+     "ppsf": 1026
+    },
+    {
+     "month": "2024-04",
+     "ppsf": 1036
+    },
+    {
+     "month": "2024-05",
+     "ppsf": 1037
+    },
+    {
+     "month": "2024-06",
+     "ppsf": 1052
+    },
+    {
+     "month": "2024-07",
+     "ppsf": 1050
+    },
+    {
+     "month": "2024-08",
+     "ppsf": 1064
+    },
+    {
+     "month": "2024-09",
+     "ppsf": 1078
+    },
+    {
+     "month": "2024-10",
+     "ppsf": 1084
+    },
+    {
+     "month": "2024-11",
+     "ppsf": 1092
+    },
+    {
+     "month": "2024-12",
+     "ppsf": 1105
+    },
+    {
+     "month": "2025-01",
+     "ppsf": 1121
+    },
+    {
+     "month": "2025-02",
+     "ppsf": 1129
+    },
+    {
+     "month": "2025-03",
+     "ppsf": 1121
+    },
+    {
+     "month": "2025-04",
+     "ppsf": 1139
+    },
+    {
+     "month": "2025-05",
+     "ppsf": 1135
+    },
+    {
+     "month": "2025-06",
+     "ppsf": 1158
+    },
+    {
+     "month": "2025-07",
+     "ppsf": 1150
+    },
+    {
+     "month": "2025-08",
+     "ppsf": 1171
+    },
+    {
+     "month": "2025-09",
+     "ppsf": 1177
+    },
+    {
+     "month": "2025-10",
+     "ppsf": 1180
+    },
+    {
+     "month": "2025-11",
+     "ppsf": 1176
+    },
+    {
+     "month": "2025-12",
+     "ppsf": 1186
+    },
+    {
+     "month": "2026-01",
+     "ppsf": 1186
+    },
+    {
+     "month": "2026-02",
+     "ppsf": 1200
+    },
+    {
+     "month": "2026-03",
+     "ppsf": 1210
+    },
+    {
+     "month": "2026-04",
+     "ppsf": 1224
+    },
+    {
+     "month": "2026-05",
+     "ppsf": 1235
+    },
+    {
+     "month": "2026-06",
+     "ppsf": 1252
+    },
+    {
+     "month": "2026-07",
+     "ppsf": 1246
+    },
+    {
+     "month": "2026-08",
+     "ppsf": 1271
+    },
+    {
+     "month": "2026-09",
+     "ppsf": 1285
+    },
+    {
+     "month": "2026-10",
+     "ppsf": 1283
+    },
+    {
+     "month": "2026-11",
+     "ppsf": 1303
+    },
+    {
+     "month": "2026-12",
+     "ppsf": 1300
+    }
+   ]
+  },
+  "amenities": [
+   {
+    "type": "beach",
+    "name": {
+     "en": "Marsana & Hudayriyat beaches",
+     "ar": "مرسانا وشواطئ الحديريات"
+    },
+    "minutes": 6
+   },
+   {
+    "type": "leisure",
+    "name": {
+     "en": "Surf Abu Dhabi",
+     "ar": "سيرف أبوظبي"
+    },
+    "minutes": 8
+   },
+   {
+    "type": "park",
+    "name": {
+     "en": "Bike Park & cycling tracks",
+     "ar": "حديقة الدراجات ومساراتها"
+    },
+    "minutes": 6
+   },
+   {
+    "type": "mall",
+    "name": {
+     "en": "Abu Dhabi Mall",
+     "ar": "أبوظبي مول"
+    },
+    "minutes": 20
+   },
+   {
+    "type": "airport",
+    "name": {
+     "en": "Zayed International Airport",
+     "ar": "مطار زايد الدولي"
+    },
+    "minutes": 32
+   }
+  ],
+  "riskNote": {
+   "en": "The island is still being built. Shops, schools and rental demand may take time to mature.",
+   "ar": "ما زالت الجزيرة قيد التطوير. قد تحتاج المتاجر والمدارس والطلب على الإيجار وقتًا لتنضج."
+  }
+ },
+ {
+  "id": "masdar",
+  "aliases": [
+   "masdar city"
+  ],
+  "name": {
+   "en": "Masdar City",
+   "ar": "مدينة مصدر"
+  },
+  "city": "abu-dhabi",
+  "avgPpsf": {
+   "apartment": 1480,
+   "villa": 1250
+  },
+  "rentalYieldPct": {
+   "apartment": 7.2,
+   "villa": 5.6
+  },
+  "nightlyRateByBeds": [
+   225,
+   315,
+   465,
+   675,
+   1050,
+   1650,
+   2400
+  ],
+  "occupancyPct": 66,
+  "serviceChargePerSqft": 14,
+  "growthAssumptionPct": 3.2,
+  "demandScore": 7.4,
+  "history": {
+   "apartment": [
+    {
+     "month": "2024-01",
+     "ppsf": 1216
+    },
+    {
+     "month": "2024-02",
+     "ppsf": 1237
+    },
+    {
+     "month": "2024-03",
+     "ppsf": 1222
+    },
+    {
+     "month": "2024-04",
+     "ppsf": 1232
+    },
+    {
+     "month": "2024-05",
+     "ppsf": 1251
+    },
+    {
+     "month": "2024-06",
+     "ppsf": 1249
+    },
+    {
+     "month": "2024-07",
+     "ppsf": 1250
+    },
+    {
+     "month": "2024-08",
+     "ppsf": 1257
+    },
+    {
+     "month": "2024-09",
+     "ppsf": 1264
+    },
+    {
+     "month": "2024-10",
+     "ppsf": 1264
+    },
+    {
+     "month": "2024-11",
+     "ppsf": 1280
+    },
+    {
+     "month": "2024-12",
+     "ppsf": 1271
+    },
+    {
+     "month": "2025-01",
+     "ppsf": 1298
+    },
+    {
+     "month": "2025-02",
+     "ppsf": 1294
+    },
+    {
+     "month": "2025-03",
+     "ppsf": 1307
+    },
+    {
+     "month": "2025-04",
+     "ppsf": 1313
+    },
+    {
+     "month": "2025-05",
+     "ppsf": 1336
+    },
+    {
+     "month": "2025-06",
+     "ppsf": 1347
+    },
+    {
+     "month": "2025-07",
+     "ppsf": 1343
+    },
+    {
+     "month": "2025-08",
+     "ppsf": 1357
+    },
+    {
+     "month": "2025-09",
+     "ppsf": 1374
+    },
+    {
+     "month": "2025-10",
+     "ppsf": 1380
+    },
+    {
+     "month": "2025-11",
+     "ppsf": 1376
+    },
+    {
+     "month": "2025-12",
+     "ppsf": 1397
+    },
+    {
+     "month": "2026-01",
+     "ppsf": 1409
+    },
+    {
+     "month": "2026-02",
+     "ppsf": 1406
+    },
+    {
+     "month": "2026-03",
+     "ppsf": 1410
+    },
+    {
+     "month": "2026-04",
+     "ppsf": 1412
+    },
+    {
+     "month": "2026-05",
+     "ppsf": 1429
+    },
+    {
+     "month": "2026-06",
+     "ppsf": 1431
+    },
+    {
+     "month": "2026-07",
+     "ppsf": 1443
+    },
+    {
+     "month": "2026-08",
+     "ppsf": 1428
+    },
+    {
+     "month": "2026-09",
+     "ppsf": 1438
+    },
+    {
+     "month": "2026-10",
+     "ppsf": 1466
+    },
+    {
+     "month": "2026-11",
+     "ppsf": 1469
+    },
+    {
+     "month": "2026-12",
+     "ppsf": 1480
+    }
+   ],
+   "villa": [
+    {
+     "month": "2024-01",
+     "ppsf": 1028
+    },
+    {
+     "month": "2024-02",
+     "ppsf": 1036
+    },
+    {
+     "month": "2024-03",
+     "ppsf": 1037
+    },
+    {
+     "month": "2024-04",
+     "ppsf": 1053
+    },
+    {
+     "month": "2024-05",
+     "ppsf": 1052
+    },
+    {
+     "month": "2024-06",
+     "ppsf": 1065
+    },
+    {
+     "month": "2024-07",
+     "ppsf": 1074
+    },
+    {
+     "month": "2024-08",
+     "ppsf": 1074
+    },
+    {
+     "month": "2024-09",
+     "ppsf": 1075
+    },
+    {
+     "month": "2024-10",
+     "ppsf": 1089
+    },
+    {
+     "month": "2024-11",
+     "ppsf": 1097
+    },
+    {
+     "month": "2024-12",
+     "ppsf": 1114
+    },
+    {
+     "month": "2025-01",
+     "ppsf": 1111
+    },
+    {
+     "month": "2025-02",
+     "ppsf": 1123
+    },
+    {
+     "month": "2025-03",
+     "ppsf": 1124
+    },
+    {
+     "month": "2025-04",
+     "ppsf": 1126
+    },
+    {
+     "month": "2025-05",
+     "ppsf": 1143
+    },
+    {
+     "month": "2025-06",
+     "ppsf": 1145
+    },
+    {
+     "month": "2025-07",
+     "ppsf": 1141
+    },
+    {
+     "month": "2025-08",
+     "ppsf": 1141
+    },
+    {
+     "month": "2025-09",
+     "ppsf": 1160
+    },
+    {
+     "month": "2025-10",
+     "ppsf": 1151
+    },
+    {
+     "month": "2025-11",
+     "ppsf": 1157
+    },
+    {
+     "month": "2025-12",
+     "ppsf": 1166
+    },
+    {
+     "month": "2026-01",
+     "ppsf": 1179
+    },
+    {
+     "month": "2026-02",
+     "ppsf": 1169
+    },
+    {
+     "month": "2026-03",
+     "ppsf": 1189
+    },
+    {
+     "month": "2026-04",
+     "ppsf": 1203
+    },
+    {
+     "month": "2026-05",
+     "ppsf": 1210
+    },
+    {
+     "month": "2026-06",
+     "ppsf": 1213
+    },
+    {
+     "month": "2026-07",
+     "ppsf": 1229
+    },
+    {
+     "month": "2026-08",
+     "ppsf": 1229
+    },
+    {
+     "month": "2026-09",
+     "ppsf": 1230
+    },
+    {
+     "month": "2026-10",
+     "ppsf": 1236
+    },
+    {
+     "month": "2026-11",
+     "ppsf": 1257
+    },
+    {
+     "month": "2026-12",
+     "ppsf": 1250
+    }
+   ]
+  },
+  "amenities": [
+   {
+    "type": "business",
+    "name": {
+     "en": "Masdar City Free Zone",
+     "ar": "المنطقة الحرة لمدينة مصدر"
+    },
+    "minutes": 4
+   },
+   {
+    "type": "school",
+    "name": {
+     "en": "MBZUAI",
+     "ar": "جامعة محمد بن زايد للذكاء الاصطناعي"
+    },
+    "minutes": 5
+   },
+   {
+    "type": "mall",
+    "name": {
+     "en": "My City Centre Masdar",
+     "ar": "ماي سيتي سنتر مصدر"
+    },
+    "minutes": 5
+   },
+   {
+    "type": "park",
+    "name": {
+     "en": "Masdar Park",
+     "ar": "حديقة مصدر"
+    },
+    "minutes": 5
+   },
+   {
+    "type": "airport",
+    "name": {
+     "en": "Zayed International Airport",
+     "ar": "مطار زايد الدولي"
+    },
+    "minutes": 9
+   }
+  ],
+  "riskNote": {
+   "en": "Demand depends on free-zone employers and university staff. New supply nearby could soften rents.",
+   "ar": "يعتمد الطلب على شركات المنطقة الحرة وموظفي الجامعة. قد يخفف المعروض الجديد القريب من الإيجارات."
+  }
+ },
+ {
+  "id": "al-raha",
+  "aliases": [
+   "al raha beach",
+   "raha beach"
+  ],
+  "name": {
+   "en": "Al Raha Beach",
+   "ar": "شاطئ الراحة"
+  },
+  "city": "abu-dhabi",
+  "avgPpsf": {
+   "apartment": 1620,
+   "villa": 1550
+  },
+  "rentalYieldPct": {
+   "apartment": 6.6,
+   "villa": 5.2
+  },
+  "nightlyRateByBeds": [
+   285,
+   400,
+   590,
+   855,
+   1330,
+   2090,
+   3040
+  ],
+  "occupancyPct": 68,
+  "serviceChargePerSqft": 17,
+  "growthAssumptionPct": 3.1,
+  "demandScore": 7.9,
+  "history": {
+   "apartment": [
+    {
+     "month": "2024-01",
+     "ppsf": 1343
+    },
+    {
+     "month": "2024-02",
+     "ppsf": 1355
+    },
+    {
+     "month": "2024-03",
+     "ppsf": 1362
+    },
+    {
+     "month": "2024-04",
+     "ppsf": 1358
+    },
+    {
+     "month": "2024-05",
+     "ppsf": 1377
+    },
+    {
+     "month": "2024-06",
+     "ppsf": 1373
+    },
+    {
+     "month": "2024-07",
+     "ppsf": 1388
+    },
+    {
+     "month": "2024-08",
+     "ppsf": 1381
+    },
+    {
+     "month": "2024-09",
+     "ppsf": 1400
+    },
+    {
+     "month": "2024-10",
+     "ppsf": 1387
+    },
+    {
+     "month": "2024-11",
+     "ppsf": 1408
+    },
+    {
+     "month": "2024-12",
+     "ppsf": 1406
+    },
+    {
+     "month": "2025-01",
+     "ppsf": 1414
+    },
+    {
+     "month": "2025-02",
+     "ppsf": 1419
+    },
+    {
+     "month": "2025-03",
+     "ppsf": 1450
+    },
+    {
+     "month": "2025-04",
+     "ppsf": 1439
+    },
+    {
+     "month": "2025-05",
+     "ppsf": 1467
+    },
+    {
+     "month": "2025-06",
+     "ppsf": 1482
+    },
+    {
+     "month": "2025-07",
+     "ppsf": 1486
+    },
+    {
+     "month": "2025-08",
+     "ppsf": 1501
+    },
+    {
+     "month": "2025-09",
+     "ppsf": 1512
+    },
+    {
+     "month": "2025-10",
+     "ppsf": 1504
+    },
+    {
+     "month": "2025-11",
+     "ppsf": 1513
+    },
+    {
+     "month": "2025-12",
+     "ppsf": 1535
+    },
+    {
+     "month": "2026-01",
+     "ppsf": 1539
+    },
+    {
+     "month": "2026-02",
+     "ppsf": 1533
+    },
+    {
+     "month": "2026-03",
+     "ppsf": 1551
+    },
+    {
+     "month": "2026-04",
+     "ppsf": 1556
+    },
+    {
+     "month": "2026-05",
+     "ppsf": 1545
+    },
+    {
+     "month": "2026-06",
+     "ppsf": 1559
+    },
+    {
+     "month": "2026-07",
+     "ppsf": 1575
+    },
+    {
+     "month": "2026-08",
+     "ppsf": 1588
+    },
+    {
+     "month": "2026-09",
+     "ppsf": 1586
+    },
+    {
+     "month": "2026-10",
+     "ppsf": 1602
+    },
+    {
+     "month": "2026-11",
+     "ppsf": 1611
+    },
+    {
+     "month": "2026-12",
+     "ppsf": 1620
+    }
+   ],
+   "villa": [
+    {
+     "month": "2024-01",
+     "ppsf": 1284
+    },
+    {
+     "month": "2024-02",
+     "ppsf": 1285
+    },
+    {
+     "month": "2024-03",
+     "ppsf": 1310
+    },
+    {
+     "month": "2024-04",
+     "ppsf": 1317
+    },
+    {
+     "month": "2024-05",
+     "ppsf": 1315
+    },
+    {
+     "month": "2024-06",
+     "ppsf": 1330
+    },
+    {
+     "month": "2024-07",
+     "ppsf": 1331
+    },
+    {
+     "month": "2024-08",
+     "ppsf": 1341
+    },
+    {
+     "month": "2024-09",
+     "ppsf": 1352
+    },
+    {
+     "month": "2024-10",
+     "ppsf": 1356
+    },
+    {
+     "month": "2024-11",
+     "ppsf": 1369
+    },
+    {
+     "month": "2024-12",
+     "ppsf": 1371
+    },
+    {
+     "month": "2025-01",
+     "ppsf": 1395
+    },
+    {
+     "month": "2025-02",
+     "ppsf": 1394
+    },
+    {
+     "month": "2025-03",
+     "ppsf": 1408
+    },
+    {
+     "month": "2025-04",
+     "ppsf": 1418
+    },
+    {
+     "month": "2025-05",
+     "ppsf": 1416
+    },
+    {
+     "month": "2025-06",
+     "ppsf": 1422
+    },
+    {
+     "month": "2025-07",
+     "ppsf": 1424
+    },
+    {
+     "month": "2025-08",
+     "ppsf": 1426
+    },
+    {
+     "month": "2025-09",
+     "ppsf": 1443
+    },
+    {
+     "month": "2025-10",
+     "ppsf": 1444
+    },
+    {
+     "month": "2025-11",
+     "ppsf": 1441
+    },
+    {
+     "month": "2025-12",
+     "ppsf": 1453
+    },
+    {
+     "month": "2026-01",
+     "ppsf": 1460
+    },
+    {
+     "month": "2026-02",
+     "ppsf": 1474
+    },
+    {
+     "month": "2026-03",
+     "ppsf": 1486
+    },
+    {
+     "month": "2026-04",
+     "ppsf": 1481
+    },
+    {
+     "month": "2026-05",
+     "ppsf": 1487
+    },
+    {
+     "month": "2026-06",
+     "ppsf": 1502
+    },
+    {
+     "month": "2026-07",
+     "ppsf": 1523
+    },
+    {
+     "month": "2026-08",
+     "ppsf": 1524
+    },
+    {
+     "month": "2026-09",
+     "ppsf": 1538
+    },
+    {
+     "month": "2026-10",
+     "ppsf": 1559
+    },
+    {
+     "month": "2026-11",
+     "ppsf": 1559
+    },
+    {
+     "month": "2026-12",
+     "ppsf": 1550
+    }
+   ]
+  },
+  "amenities": [
+   {
+    "type": "beach",
+    "name": {
+     "en": "Al Raha Beach promenade",
+     "ar": "ممشى شاطئ الراحة"
+    },
+    "minutes": 4
+   },
+   {
+    "type": "mall",
+    "name": {
+     "en": "Al Raha Mall",
+     "ar": "الراحة مول"
+    },
+    "minutes": 7
+   },
+   {
+    "type": "mall",
+    "name": {
+     "en": "Yas Mall",
+     "ar": "ياس مول"
+    },
+    "minutes": 11
+   },
+   {
+    "type": "school",
+    "name": {
+     "en": "Raha International School",
+     "ar": "مدرسة الراحة الدولية"
+    },
+    "minutes": 10
+   },
+   {
+    "type": "airport",
+    "name": {
+     "en": "Zayed International Airport",
+     "ar": "مطار زايد الدولي"
+    },
+    "minutes": 13
+   }
+  ],
+  "riskNote": {
+   "en": "Some buildings are older. Check the service charge history and planned maintenance before you offer.",
+   "ar": "بعض المباني أقدم. راجع سجل رسوم الخدمة والصيانة المخطط لها قبل تقديم عرض."
+  }
+ },
+ {
+  "id": "dubai-marina",
+  "aliases": [
+   "dubai marina",
+   "marina"
+  ],
+  "name": {
+   "en": "Dubai Marina",
+   "ar": "دبي مارينا"
+  },
+  "city": "dubai",
+  "avgPpsf": {
+   "apartment": 2080,
+   "villa": 2300
+  },
+  "rentalYieldPct": {
+   "apartment": 6.3,
+   "villa": 5
+  },
+  "nightlyRateByBeds": [
+   405,
+   565,
+   835,
+   1215,
+   1890,
+   2970,
+   4320
+  ],
+  "occupancyPct": 76,
+  "serviceChargePerSqft": 18,
+  "growthAssumptionPct": 3,
+  "demandScore": 9,
+  "history": {
+   "apartment": [
+    {
+     "month": "2024-01",
+     "ppsf": 1744
+    },
+    {
+     "month": "2024-02",
+     "ppsf": 1745
+    },
+    {
+     "month": "2024-03",
+     "ppsf": 1753
+    },
+    {
+     "month": "2024-04",
+     "ppsf": 1759
+    },
+    {
+     "month": "2024-05",
+     "ppsf": 1781
+    },
+    {
+     "month": "2024-06",
+     "ppsf": 1774
+    },
+    {
+     "month": "2024-07",
+     "ppsf": 1780
+    },
+    {
+     "month": "2024-08",
+     "ppsf": 1784
+    },
+    {
+     "month": "2024-09",
+     "ppsf": 1789
+    },
+    {
+     "month": "2024-10",
+     "ppsf": 1821
+    },
+    {
+     "month": "2024-11",
+     "ppsf": 1821
+    },
+    {
+     "month": "2024-12",
+     "ppsf": 1829
+    },
+    {
+     "month": "2025-01",
+     "ppsf": 1845
+    },
+    {
+     "month": "2025-02",
+     "ppsf": 1864
+    },
+    {
+     "month": "2025-03",
+     "ppsf": 1856
+    },
+    {
+     "month": "2025-04",
+     "ppsf": 1887
+    },
+    {
+     "month": "2025-05",
+     "ppsf": 1893
+    },
+    {
+     "month": "2025-06",
+     "ppsf": 1916
+    },
+    {
+     "month": "2025-07",
+     "ppsf": 1929
+    },
+    {
+     "month": "2025-08",
+     "ppsf": 1915
+    },
+    {
+     "month": "2025-09",
+     "ppsf": 1953
+    },
+    {
+     "month": "2025-10",
+     "ppsf": 1958
+    },
+    {
+     "month": "2025-11",
+     "ppsf": 1952
+    },
+    {
+     "month": "2025-12",
+     "ppsf": 1980
+    },
+    {
+     "month": "2026-01",
+     "ppsf": 1972
+    },
+    {
+     "month": "2026-02",
+     "ppsf": 1961
+    },
+    {
+     "month": "2026-03",
+     "ppsf": 1967
+    },
+    {
+     "month": "2026-04",
+     "ppsf": 1977
+    },
+    {
+     "month": "2026-05",
+     "ppsf": 1995
+    },
+    {
+     "month": "2026-06",
+     "ppsf": 1993
+    },
+    {
+     "month": "2026-07",
+     "ppsf": 2018
+    },
+    {
+     "month": "2026-08",
+     "ppsf": 2036
+    },
+    {
+     "month": "2026-09",
+     "ppsf": 2053
+    },
+    {
+     "month": "2026-10",
+     "ppsf": 2056
+    },
+    {
+     "month": "2026-11",
+     "ppsf": 2073
+    },
+    {
+     "month": "2026-12",
+     "ppsf": 2080
+    }
+   ],
+   "villa": [
+    {
+     "month": "2024-01",
+     "ppsf": 1926
+    },
+    {
+     "month": "2024-02",
+     "ppsf": 1949
+    },
+    {
+     "month": "2024-03",
+     "ppsf": 1951
+    },
+    {
+     "month": "2024-04",
+     "ppsf": 1976
+    },
+    {
+     "month": "2024-05",
+     "ppsf": 1971
+    },
+    {
+     "month": "2024-06",
+     "ppsf": 1992
+    },
+    {
+     "month": "2024-07",
+     "ppsf": 2016
+    },
+    {
+     "month": "2024-08",
+     "ppsf": 2008
+    },
+    {
+     "month": "2024-09",
+     "ppsf": 2039
+    },
+    {
+     "month": "2024-10",
+     "ppsf": 2061
+    },
+    {
+     "month": "2024-11",
+     "ppsf": 2046
+    },
+    {
+     "month": "2024-12",
+     "ppsf": 2059
+    },
+    {
+     "month": "2025-01",
+     "ppsf": 2062
+    },
+    {
+     "month": "2025-02",
+     "ppsf": 2071
+    },
+    {
+     "month": "2025-03",
+     "ppsf": 2076
+    },
+    {
+     "month": "2025-04",
+     "ppsf": 2102
+    },
+    {
+     "month": "2025-05",
+     "ppsf": 2103
+    },
+    {
+     "month": "2025-06",
+     "ppsf": 2116
+    },
+    {
+     "month": "2025-07",
+     "ppsf": 2130
+    },
+    {
+     "month": "2025-08",
+     "ppsf": 2134
+    },
+    {
+     "month": "2025-09",
+     "ppsf": 2112
+    },
+    {
+     "month": "2025-10",
+     "ppsf": 2133
+    },
+    {
+     "month": "2025-11",
+     "ppsf": 2150
+    },
+    {
+     "month": "2025-12",
+     "ppsf": 2169
+    },
+    {
+     "month": "2026-01",
+     "ppsf": 2168
+    },
+    {
+     "month": "2026-02",
+     "ppsf": 2187
+    },
+    {
+     "month": "2026-03",
+     "ppsf": 2186
+    },
+    {
+     "month": "2026-04",
+     "ppsf": 2222
+    },
+    {
+     "month": "2026-05",
+     "ppsf": 2227
+    },
+    {
+     "month": "2026-06",
+     "ppsf": 2226
+    },
+    {
+     "month": "2026-07",
+     "ppsf": 2260
+    },
+    {
+     "month": "2026-08",
+     "ppsf": 2260
+    },
+    {
+     "month": "2026-09",
+     "ppsf": 2300
+    },
+    {
+     "month": "2026-10",
+     "ppsf": 2309
+    },
+    {
+     "month": "2026-11",
+     "ppsf": 2315
+    },
+    {
+     "month": "2026-12",
+     "ppsf": 2300
+    }
+   ]
+  },
+  "amenities": [
+   {
+    "type": "beach",
+    "name": {
+     "en": "JBR Beach",
+     "ar": "شاطئ جي بي آر"
+    },
+    "minutes": 7
+   },
+   {
+    "type": "mall",
+    "name": {
+     "en": "Dubai Marina Mall",
+     "ar": "دبي مارينا مول"
+    },
+    "minutes": 5
+   },
+   {
+    "type": "metro",
+    "name": {
+     "en": "DMCC Metro Station",
+     "ar": "محطة مترو مركز دبي للسلع المتعددة"
+    },
+    "minutes": 6
+   },
+   {
+    "type": "leisure",
+    "name": {
+     "en": "Marina Walk",
+     "ar": "مارينا ووك"
+    },
+    "minutes": 3
+   },
+   {
+    "type": "golf",
+    "name": {
+     "en": "Emirates Golf Club",
+     "ar": "نادي الإمارات للجولف"
+    },
+    "minutes": 10
+   },
+   {
+    "type": "airport",
+    "name": {
+     "en": "Dubai International Airport",
+     "ar": "مطار دبي الدولي"
+    },
+    "minutes": 32
+   }
+  ],
+  "riskNote": {
+   "en": "Holiday-home competition is strong. Good photos, reviews and management decide the occupancy.",
+   "ar": "المنافسة قوية بين بيوت العطلات. الصور الجيدة والتقييمات والإدارة تحدد نسبة الإشغال."
+  }
+ },
+ {
+  "id": "downtown",
+  "aliases": [
+   "downtown dubai",
+   "downtown"
+  ],
+  "name": {
+   "en": "Downtown Dubai",
+   "ar": "وسط مدينة دبي"
+  },
+  "city": "dubai",
+  "avgPpsf": {
+   "apartment": 2780,
+   "villa": 2950
+  },
+  "rentalYieldPct": {
+   "apartment": 5.6,
+   "villa": 4.5
+  },
+  "nightlyRateByBeds": [
+   480,
+   670,
+   990,
+   1440,
+   2240,
+   3520,
+   5120
+  ],
+  "occupancyPct": 77,
+  "serviceChargePerSqft": 24,
+  "growthAssumptionPct": 3.4,
+  "demandScore": 9.2,
+  "history": {
+   "apartment": [
+    {
+     "month": "2024-01",
+     "ppsf": 2281
+    },
+    {
+     "month": "2024-02",
+     "ppsf": 2307
+    },
+    {
+     "month": "2024-03",
+     "ppsf": 2317
+    },
+    {
+     "month": "2024-04",
+     "ppsf": 2302
+    },
+    {
+     "month": "2024-05",
+     "ppsf": 2329
+    },
+    {
+     "month": "2024-06",
+     "ppsf": 2320
+    },
+    {
+     "month": "2024-07",
+     "ppsf": 2357
+    },
+    {
+     "month": "2024-08",
+     "ppsf": 2338
+    },
+    {
+     "month": "2024-09",
+     "ppsf": 2366
+    },
+    {
+     "month": "2024-10",
+     "ppsf": 2389
+    },
+    {
+     "month": "2024-11",
+     "ppsf": 2396
+    },
+    {
+     "month": "2024-12",
+     "ppsf": 2422
+    },
+    {
+     "month": "2025-01",
+     "ppsf": 2410
+    },
+    {
+     "month": "2025-02",
+     "ppsf": 2453
+    },
+    {
+     "month": "2025-03",
+     "ppsf": 2469
+    },
+    {
+     "month": "2025-04",
+     "ppsf": 2482
+    },
+    {
+     "month": "2025-05",
+     "ppsf": 2497
+    },
+    {
+     "month": "2025-06",
+     "ppsf": 2533
+    },
+    {
+     "month": "2025-07",
+     "ppsf": 2520
+    },
+    {
+     "month": "2025-08",
+     "ppsf": 2550
+    },
+    {
+     "month": "2025-09",
+     "ppsf": 2588
+    },
+    {
+     "month": "2025-10",
+     "ppsf": 2571
+    },
+    {
+     "month": "2025-11",
+     "ppsf": 2589
+    },
+    {
+     "month": "2025-12",
+     "ppsf": 2580
+    },
+    {
+     "month": "2026-01",
+     "ppsf": 2602
+    },
+    {
+     "month": "2026-02",
+     "ppsf": 2635
+    },
+    {
+     "month": "2026-03",
+     "ppsf": 2622
+    },
+    {
+     "month": "2026-04",
+     "ppsf": 2643
+    },
+    {
+     "month": "2026-05",
+     "ppsf": 2667
+    },
+    {
+     "month": "2026-06",
+     "ppsf": 2688
+    },
+    {
+     "month": "2026-07",
+     "ppsf": 2681
+    },
+    {
+     "month": "2026-08",
+     "ppsf": 2708
+    },
+    {
+     "month": "2026-09",
+     "ppsf": 2710
+    },
+    {
+     "month": "2026-10",
+     "ppsf": 2743
+    },
+    {
+     "month": "2026-11",
+     "ppsf": 2776
+    },
+    {
+     "month": "2026-12",
+     "ppsf": 2780
+    }
+   ],
+   "villa": [
+    {
+     "month": "2024-01",
+     "ppsf": 2423
+    },
+    {
+     "month": "2024-02",
+     "ppsf": 2437
+    },
+    {
+     "month": "2024-03",
+     "ppsf": 2442
+    },
+    {
+     "month": "2024-04",
+     "ppsf": 2495
+    },
+    {
+     "month": "2024-05",
+     "ppsf": 2487
+    },
+    {
+     "month": "2024-06",
+     "ppsf": 2514
+    },
+    {
+     "month": "2024-07",
+     "ppsf": 2527
+    },
+    {
+     "month": "2024-08",
+     "ppsf": 2535
+    },
+    {
+     "month": "2024-09",
+     "ppsf": 2548
+    },
+    {
+     "month": "2024-10",
+     "ppsf": 2599
+    },
+    {
+     "month": "2024-11",
+     "ppsf": 2585
+    },
+    {
+     "month": "2024-12",
+     "ppsf": 2615
+    },
+    {
+     "month": "2025-01",
+     "ppsf": 2627
+    },
+    {
+     "month": "2025-02",
+     "ppsf": 2656
+    },
+    {
+     "month": "2025-03",
+     "ppsf": 2643
+    },
+    {
+     "month": "2025-04",
+     "ppsf": 2645
+    },
+    {
+     "month": "2025-05",
+     "ppsf": 2654
+    },
+    {
+     "month": "2025-06",
+     "ppsf": 2678
+    },
+    {
+     "month": "2025-07",
+     "ppsf": 2666
+    },
+    {
+     "month": "2025-08",
+     "ppsf": 2676
+    },
+    {
+     "month": "2025-09",
+     "ppsf": 2687
+    },
+    {
+     "month": "2025-10",
+     "ppsf": 2740
+    },
+    {
+     "month": "2025-11",
+     "ppsf": 2743
+    },
+    {
+     "month": "2025-12",
+     "ppsf": 2772
+    },
+    {
+     "month": "2026-01",
+     "ppsf": 2757
+    },
+    {
+     "month": "2026-02",
+     "ppsf": 2781
+    },
+    {
+     "month": "2026-03",
+     "ppsf": 2809
+    },
+    {
+     "month": "2026-04",
+     "ppsf": 2812
+    },
+    {
+     "month": "2026-05",
+     "ppsf": 2866
+    },
+    {
+     "month": "2026-06",
+     "ppsf": 2887
+    },
+    {
+     "month": "2026-07",
+     "ppsf": 2885
+    },
+    {
+     "month": "2026-08",
+     "ppsf": 2885
+    },
+    {
+     "month": "2026-09",
+     "ppsf": 2912
+    },
+    {
+     "month": "2026-10",
+     "ppsf": 2949
+    },
+    {
+     "month": "2026-11",
+     "ppsf": 2965
+    },
+    {
+     "month": "2026-12",
+     "ppsf": 2950
+    }
+   ]
+  },
+  "amenities": [
+   {
+    "type": "mall",
+    "name": {
+     "en": "The Dubai Mall",
+     "ar": "دبي مول"
+    },
+    "minutes": 6
+   },
+   {
+    "type": "leisure",
+    "name": {
+     "en": "Burj Khalifa & Dubai Fountain",
+     "ar": "برج خليفة ونافورة دبي"
+    },
+    "minutes": 5
+   },
+   {
+    "type": "culture",
+    "name": {
+     "en": "Dubai Opera",
+     "ar": "دبي أوبرا"
+    },
+    "minutes": 5
+   },
+   {
+    "type": "metro",
+    "name": {
+     "en": "Burj Khalifa/Dubai Mall Metro",
+     "ar": "محطة مترو برج خليفة/دبي مول"
+    },
+    "minutes": 7
+   },
+   {
+    "type": "business",
+    "name": {
+     "en": "DIFC",
+     "ar": "مركز دبي المالي العالمي"
+    },
+    "minutes": 9
+   },
+   {
+    "type": "airport",
+    "name": {
+     "en": "Dubai International Airport",
+     "ar": "مطار دبي الدولي"
+    },
+    "minutes": 17
+   }
+  ],
+  "riskNote": {
+   "en": "Much of the demand comes from visitors, so rental income can swing with the tourist season.",
+   "ar": "يأتي جزء كبير من الطلب من الزوار، لذا قد يتقلب دخل الإيجار مع الموسم السياحي."
+  }
+ },
+ {
+  "id": "jvc",
+  "aliases": [
+   "jvc (jumeirah village circle)",
+   "jumeirah village circle",
+   "jvc"
+  ],
+  "name": {
+   "en": "Jumeirah Village Circle",
+   "ar": "قرية جميرا الدائرية"
+  },
+  "city": "dubai",
+  "avgPpsf": {
+   "apartment": 1380,
+   "villa": 1150
+  },
+  "rentalYieldPct": {
+   "apartment": 7.4,
+   "villa": 6
+  },
+  "nightlyRateByBeds": [
+   240,
+   335,
+   495,
+   720,
+   1120,
+   1760,
+   2560
+  ],
+  "occupancyPct": 70,
+  "serviceChargePerSqft": 14,
+  "growthAssumptionPct": 2.6,
+  "demandScore": 8,
+  "history": {
+   "apartment": [
+    {
+     "month": "2024-01",
+     "ppsf": 1176
+    },
+    {
+     "month": "2024-02",
+     "ppsf": 1179
+    },
+    {
+     "month": "2024-03",
+     "ppsf": 1183
+    },
+    {
+     "month": "2024-04",
+     "ppsf": 1182
+    },
+    {
+     "month": "2024-05",
+     "ppsf": 1194
+    },
+    {
+     "month": "2024-06",
+     "ppsf": 1187
+    },
+    {
+     "month": "2024-07",
+     "ppsf": 1197
+    },
+    {
+     "month": "2024-08",
+     "ppsf": 1195
+    },
+    {
+     "month": "2024-09",
+     "ppsf": 1218
+    },
+    {
+     "month": "2024-10",
+     "ppsf": 1217
+    },
+    {
+     "month": "2024-11",
+     "ppsf": 1223
+    },
+    {
+     "month": "2024-12",
+     "ppsf": 1220
+    },
+    {
+     "month": "2025-01",
+     "ppsf": 1238
+    },
+    {
+     "month": "2025-02",
+     "ppsf": 1245
+    },
+    {
+     "month": "2025-03",
+     "ppsf": 1265
+    },
+    {
+     "month": "2025-04",
+     "ppsf": 1254
+    },
+    {
+     "month": "2025-05",
+     "ppsf": 1263
+    },
+    {
+     "month": "2025-06",
+     "ppsf": 1283
+    },
+    {
+     "month": "2025-07",
+     "ppsf": 1281
+    },
+    {
+     "month": "2025-08",
+     "ppsf": 1295
+    },
+    {
+     "month": "2025-09",
+     "ppsf": 1283
+    },
+    {
+     "month": "2025-10",
+     "ppsf": 1307
+    },
+    {
+     "month": "2025-11",
+     "ppsf": 1304
+    },
+    {
+     "month": "2025-12",
+     "ppsf": 1298
+    },
+    {
+     "month": "2026-01",
+     "ppsf": 1300
+    },
+    {
+     "month": "2026-02",
+     "ppsf": 1314
+    },
+    {
+     "month": "2026-03",
+     "ppsf": 1319
+    },
+    {
+     "month": "2026-04",
+     "ppsf": 1332
+    },
+    {
+     "month": "2026-05",
+     "ppsf": 1316
+    },
+    {
+     "month": "2026-06",
+     "ppsf": 1337
+    },
+    {
+     "month": "2026-07",
+     "ppsf": 1335
+    },
+    {
+     "month": "2026-08",
+     "ppsf": 1348
+    },
+    {
+     "month": "2026-09",
+     "ppsf": 1361
+    },
+    {
+     "month": "2026-10",
+     "ppsf": 1364
+    },
+    {
+     "month": "2026-11",
+     "ppsf": 1383
+    },
+    {
+     "month": "2026-12",
+     "ppsf": 1380
+    }
+   ],
+   "villa": [
+    {
+     "month": "2024-01",
+     "ppsf": 981
+    },
+    {
+     "month": "2024-02",
+     "ppsf": 996
+    },
+    {
+     "month": "2024-03",
+     "ppsf": 997
+    },
+    {
+     "month": "2024-04",
+     "ppsf": 1007
+    },
+    {
+     "month": "2024-05",
+     "ppsf": 1002
+    },
+    {
+     "month": "2024-06",
+     "ppsf": 1011
+    },
+    {
+     "month": "2024-07",
+     "ppsf": 1026
+    },
+    {
+     "month": "2024-08",
+     "ppsf": 1017
+    },
+    {
+     "month": "2024-09",
+     "ppsf": 1028
+    },
+    {
+     "month": "2024-10",
+     "ppsf": 1037
+    },
+    {
+     "month": "2024-11",
+     "ppsf": 1032
+    },
+    {
+     "month": "2024-12",
+     "ppsf": 1049
+    },
+    {
+     "month": "2025-01",
+     "ppsf": 1055
+    },
+    {
+     "month": "2025-02",
+     "ppsf": 1053
+    },
+    {
+     "month": "2025-03",
+     "ppsf": 1057
+    },
+    {
+     "month": "2025-04",
+     "ppsf": 1044
+    },
+    {
+     "month": "2025-05",
+     "ppsf": 1050
+    },
+    {
+     "month": "2025-06",
+     "ppsf": 1061
+    },
+    {
+     "month": "2025-07",
+     "ppsf": 1061
+    },
+    {
+     "month": "2025-08",
+     "ppsf": 1066
+    },
+    {
+     "month": "2025-09",
+     "ppsf": 1065
+    },
+    {
+     "month": "2025-10",
+     "ppsf": 1075
+    },
+    {
+     "month": "2025-11",
+     "ppsf": 1087
+    },
+    {
+     "month": "2025-12",
+     "ppsf": 1078
+    },
+    {
+     "month": "2026-01",
+     "ppsf": 1085
+    },
+    {
+     "month": "2026-02",
+     "ppsf": 1092
+    },
+    {
+     "month": "2026-03",
+     "ppsf": 1113
+    },
+    {
+     "month": "2026-04",
+     "ppsf": 1115
+    },
+    {
+     "month": "2026-05",
+     "ppsf": 1113
+    },
+    {
+     "month": "2026-06",
+     "ppsf": 1128
+    },
+    {
+     "month": "2026-07",
+     "ppsf": 1128
+    },
+    {
+     "month": "2026-08",
+     "ppsf": 1146
+    },
+    {
+     "month": "2026-09",
+     "ppsf": 1145
+    },
+    {
+     "month": "2026-10",
+     "ppsf": 1148
+    },
+    {
+     "month": "2026-11",
+     "ppsf": 1156
+    },
+    {
+     "month": "2026-12",
+     "ppsf": 1150
+    }
+   ]
+  },
+  "amenities": [
+   {
+    "type": "mall",
+    "name": {
+     "en": "Circle Mall",
+     "ar": "سيركل مول"
+    },
+    "minutes": 5
+   },
+   {
+    "type": "park",
+    "name": {
+     "en": "Circle Park",
+     "ar": "سيركل بارك"
+    },
+    "minutes": 5
+   },
+   {
+    "type": "school",
+    "name": {
+     "en": "JSS International School",
+     "ar": "مدرسة جي إس إس الدولية"
+    },
+    "minutes": 6
+   },
+   {
+    "type": "leisure",
+    "name": {
+     "en": "Dubai Miracle Garden",
+     "ar": "حديقة دبي المعجزة"
+    },
+    "minutes": 12
+   },
+   {
+    "type": "airport",
+    "name": {
+     "en": "Dubai International Airport",
+     "ar": "مطار دبي الدولي"
+    },
+    "minutes": 30
+   }
+  ],
+  "riskNote": {
+   "en": "Many new buildings are due for handover, which could slow rent and price growth.",
+   "ar": "من المقرر تسليم مبانٍ جديدة كثيرة، ما قد يبطئ نمو الإيجار والسعر."
+  }
+ },
+ {
+  "id": "business-bay",
+  "aliases": [
+   "business bay"
+  ],
+  "name": {
+   "en": "Business Bay",
+   "ar": "الخليج التجاري"
+  },
+  "city": "dubai",
+  "avgPpsf": {
+   "apartment": 2240,
+   "villa": 2350
+  },
+  "rentalYieldPct": {
+   "apartment": 6.5,
+   "villa": 5
+  },
+  "nightlyRateByBeds": [
+   345,
+   485,
+   715,
+   1035,
+   1610,
+   2530,
+   3680
+  ],
+  "occupancyPct": 73,
+  "serviceChargePerSqft": 19,
+  "growthAssumptionPct": 3,
+  "demandScore": 8.6,
+  "history": {
+   "apartment": [
+    {
+     "month": "2024-01",
+     "ppsf": 1866
+    },
+    {
+     "month": "2024-02",
+     "ppsf": 1857
+    },
+    {
+     "month": "2024-03",
+     "ppsf": 1864
+    },
+    {
+     "month": "2024-04",
+     "ppsf": 1880
+    },
+    {
+     "month": "2024-05",
+     "ppsf": 1897
+    },
+    {
+     "month": "2024-06",
+     "ppsf": 1887
+    },
+    {
+     "month": "2024-07",
+     "ppsf": 1891
+    },
+    {
+     "month": "2024-08",
+     "ppsf": 1904
+    },
+    {
+     "month": "2024-09",
+     "ppsf": 1922
+    },
+    {
+     "month": "2024-10",
+     "ppsf": 1941
+    },
+    {
+     "month": "2024-11",
+     "ppsf": 1956
+    },
+    {
+     "month": "2024-12",
+     "ppsf": 1964
+    },
+    {
+     "month": "2025-01",
+     "ppsf": 2000
+    },
+    {
+     "month": "2025-02",
+     "ppsf": 1989
+    },
+    {
+     "month": "2025-03",
+     "ppsf": 2006
+    },
+    {
+     "month": "2025-04",
+     "ppsf": 2039
+    },
+    {
+     "month": "2025-05",
+     "ppsf": 2022
+    },
+    {
+     "month": "2025-06",
+     "ppsf": 2057
+    },
+    {
+     "month": "2025-07",
+     "ppsf": 2066
+    },
+    {
+     "month": "2025-08",
+     "ppsf": 2054
+    },
+    {
+     "month": "2025-09",
+     "ppsf": 2063
+    },
+    {
+     "month": "2025-10",
+     "ppsf": 2082
+    },
+    {
+     "month": "2025-11",
+     "ppsf": 2099
+    },
+    {
+     "month": "2025-12",
+     "ppsf": 2092
+    },
+    {
+     "month": "2026-01",
+     "ppsf": 2122
+    },
+    {
+     "month": "2026-02",
+     "ppsf": 2106
+    },
+    {
+     "month": "2026-03",
+     "ppsf": 2137
+    },
+    {
+     "month": "2026-04",
+     "ppsf": 2126
+    },
+    {
+     "month": "2026-05",
+     "ppsf": 2139
+    },
+    {
+     "month": "2026-06",
+     "ppsf": 2152
+    },
+    {
+     "month": "2026-07",
+     "ppsf": 2156
+    },
+    {
+     "month": "2026-08",
+     "ppsf": 2180
+    },
+    {
+     "month": "2026-09",
+     "ppsf": 2184
+    },
+    {
+     "month": "2026-10",
+     "ppsf": 2211
+    },
+    {
+     "month": "2026-11",
+     "ppsf": 2250
+    },
+    {
+     "month": "2026-12",
+     "ppsf": 2240
+    }
+   ],
+   "villa": [
+    {
+     "month": "2024-01",
+     "ppsf": 1968
+    },
+    {
+     "month": "2024-02",
+     "ppsf": 1986
+    },
+    {
+     "month": "2024-03",
+     "ppsf": 1990
+    },
+    {
+     "month": "2024-04",
+     "ppsf": 2027
+    },
+    {
+     "month": "2024-05",
+     "ppsf": 2015
+    },
+    {
+     "month": "2024-06",
+     "ppsf": 2032
+    },
+    {
+     "month": "2024-07",
+     "ppsf": 2048
+    },
+    {
+     "month": "2024-08",
+     "ppsf": 2044
+    },
+    {
+     "month": "2024-09",
+     "ppsf": 2082
+    },
+    {
+     "month": "2024-10",
+     "ppsf": 2081
+    },
+    {
+     "month": "2024-11",
+     "ppsf": 2076
+    },
+    {
+     "month": "2024-12",
+     "ppsf": 2082
+    },
+    {
+     "month": "2025-01",
+     "ppsf": 2101
+    },
+    {
+     "month": "2025-02",
+     "ppsf": 2111
+    },
+    {
+     "month": "2025-03",
+     "ppsf": 2106
+    },
+    {
+     "month": "2025-04",
+     "ppsf": 2132
+    },
+    {
+     "month": "2025-05",
+     "ppsf": 2111
+    },
+    {
+     "month": "2025-06",
+     "ppsf": 2141
+    },
+    {
+     "month": "2025-07",
+     "ppsf": 2156
+    },
+    {
+     "month": "2025-08",
+     "ppsf": 2170
+    },
+    {
+     "month": "2025-09",
+     "ppsf": 2160
+    },
+    {
+     "month": "2025-10",
+     "ppsf": 2164
+    },
+    {
+     "month": "2025-11",
+     "ppsf": 2212
+    },
+    {
+     "month": "2025-12",
+     "ppsf": 2197
+    },
+    {
+     "month": "2026-01",
+     "ppsf": 2239
+    },
+    {
+     "month": "2026-02",
+     "ppsf": 2254
+    },
+    {
+     "month": "2026-03",
+     "ppsf": 2277
+    },
+    {
+     "month": "2026-04",
+     "ppsf": 2286
+    },
+    {
+     "month": "2026-05",
+     "ppsf": 2280
+    },
+    {
+     "month": "2026-06",
+     "ppsf": 2287
+    },
+    {
+     "month": "2026-07",
+     "ppsf": 2291
+    },
+    {
+     "month": "2026-08",
+     "ppsf": 2329
+    },
+    {
+     "month": "2026-09",
+     "ppsf": 2307
+    },
+    {
+     "month": "2026-10",
+     "ppsf": 2334
+    },
+    {
+     "month": "2026-11",
+     "ppsf": 2358
+    },
+    {
+     "month": "2026-12",
+     "ppsf": 2350
+    }
+   ]
+  },
+  "amenities": [
+   {
+    "type": "leisure",
+    "name": {
+     "en": "Dubai Water Canal",
+     "ar": "قناة دبي المائية"
+    },
+    "minutes": 4
+   },
+   {
+    "type": "metro",
+    "name": {
+     "en": "Business Bay Metro Station",
+     "ar": "محطة مترو الخليج التجاري"
+    },
+    "minutes": 6
+   },
+   {
+    "type": "mall",
+    "name": {
+     "en": "The Dubai Mall",
+     "ar": "دبي مول"
+    },
+    "minutes": 9
+   },
+   {
+    "type": "business",
+    "name": {
+     "en": "DIFC",
+     "ar": "مركز دبي المالي العالمي"
+    },
+    "minutes": 10
+   },
+   {
+    "type": "airport",
+    "name": {
+     "en": "Dubai International Airport",
+     "ar": "مطار دبي الدولي"
+    },
+    "minutes": 18
+   }
+  ],
+  "riskNote": {
+   "en": "Construction continues in parts of the district. Check for building sites near the unit.",
+   "ar": "ما زال البناء مستمرًا في أجزاء من المنطقة. تحقق من مواقع البناء القريبة من الوحدة."
+  }
+ },
+ {
+  "id": "palm",
+  "aliases": [
+   "palm jumeirah",
+   "the palm jumeirah"
+  ],
+  "name": {
+   "en": "Palm Jumeirah",
+   "ar": "نخلة جميرا"
+  },
+  "city": "dubai",
+  "avgPpsf": {
+   "apartment": 3450,
+   "villa": 4600
+  },
+  "rentalYieldPct": {
+   "apartment": 5,
+   "villa": 4
+  },
+  "nightlyRateByBeds": [
+   600,
+   840,
+   1240,
+   1800,
+   2800,
+   4400,
+   6400
+  ],
+  "occupancyPct": 72,
+  "serviceChargePerSqft": 22,
+  "growthAssumptionPct": 3.8,
+  "demandScore": 9.1,
+  "history": {
+   "apartment": [
+    {
+     "month": "2024-01",
+     "ppsf": 2697
+    },
+    {
+     "month": "2024-02",
+     "ppsf": 2719
+    },
+    {
+     "month": "2024-03",
+     "ppsf": 2734
+    },
+    {
+     "month": "2024-04",
+     "ppsf": 2733
+    },
+    {
+     "month": "2024-05",
+     "ppsf": 2762
+    },
+    {
+     "month": "2024-06",
+     "ppsf": 2751
+    },
+    {
+     "month": "2024-07",
+     "ppsf": 2795
+    },
+    {
+     "month": "2024-08",
+     "ppsf": 2788
+    },
+    {
+     "month": "2024-09",
+     "ppsf": 2843
+    },
+    {
+     "month": "2024-10",
+     "ppsf": 2851
+    },
+    {
+     "month": "2024-11",
+     "ppsf": 2885
+    },
+    {
+     "month": "2024-12",
+     "ppsf": 2918
+    },
+    {
+     "month": "2025-01",
+     "ppsf": 2932
+    },
+    {
+     "month": "2025-02",
+     "ppsf": 2991
+    },
+    {
+     "month": "2025-03",
+     "ppsf": 3000
+    },
+    {
+     "month": "2025-04",
+     "ppsf": 3016
+    },
+    {
+     "month": "2025-05",
+     "ppsf": 3056
+    },
+    {
+     "month": "2025-06",
+     "ppsf": 3065
+    },
+    {
+     "month": "2025-07",
+     "ppsf": 3098
+    },
+    {
+     "month": "2025-08",
+     "ppsf": 3088
+    },
+    {
+     "month": "2025-09",
+     "ppsf": 3092
+    },
+    {
+     "month": "2025-10",
+     "ppsf": 3096
+    },
+    {
+     "month": "2025-11",
+     "ppsf": 3158
+    },
+    {
+     "month": "2025-12",
+     "ppsf": 3155
+    },
+    {
+     "month": "2026-01",
+     "ppsf": 3188
+    },
+    {
+     "month": "2026-02",
+     "ppsf": 3169
+    },
+    {
+     "month": "2026-03",
+     "ppsf": 3194
+    },
+    {
+     "month": "2026-04",
+     "ppsf": 3250
+    },
+    {
+     "month": "2026-05",
+     "ppsf": 3274
+    },
+    {
+     "month": "2026-06",
+     "ppsf": 3267
+    },
+    {
+     "month": "2026-07",
+     "ppsf": 3347
+    },
+    {
+     "month": "2026-08",
+     "ppsf": 3331
+    },
+    {
+     "month": "2026-09",
+     "ppsf": 3375
+    },
+    {
+     "month": "2026-10",
+     "ppsf": 3392
+    },
+    {
+     "month": "2026-11",
+     "ppsf": 3467
+    },
+    {
+     "month": "2026-12",
+     "ppsf": 3450
+    }
+   ],
+   "villa": [
+    {
+     "month": "2024-01",
+     "ppsf": 3647
+    },
+    {
+     "month": "2024-02",
+     "ppsf": 3660
+    },
+    {
+     "month": "2024-03",
+     "ppsf": 3674
+    },
+    {
+     "month": "2024-04",
+     "ppsf": 3707
+    },
+    {
+     "month": "2024-05",
+     "ppsf": 3754
+    },
+    {
+     "month": "2024-06",
+     "ppsf": 3786
+    },
+    {
+     "month": "2024-07",
+     "ppsf": 3795
+    },
+    {
+     "month": "2024-08",
+     "ppsf": 3886
+    },
+    {
+     "month": "2024-09",
+     "ppsf": 3852
+    },
+    {
+     "month": "2024-10",
+     "ppsf": 3888
+    },
+    {
+     "month": "2024-11",
+     "ppsf": 3891
+    },
+    {
+     "month": "2024-12",
+     "ppsf": 3930
+    },
+    {
+     "month": "2025-01",
+     "ppsf": 3981
+    },
+    {
+     "month": "2025-02",
+     "ppsf": 3962
+    },
+    {
+     "month": "2025-03",
+     "ppsf": 4000
+    },
+    {
+     "month": "2025-04",
+     "ppsf": 4009
+    },
+    {
+     "month": "2025-05",
+     "ppsf": 4061
+    },
+    {
+     "month": "2025-06",
+     "ppsf": 4063
+    },
+    {
+     "month": "2025-07",
+     "ppsf": 4123
+    },
+    {
+     "month": "2025-08",
+     "ppsf": 4088
+    },
+    {
+     "month": "2025-09",
+     "ppsf": 4135
+    },
+    {
+     "month": "2025-10",
+     "ppsf": 4187
+    },
+    {
+     "month": "2025-11",
+     "ppsf": 4177
+    },
+    {
+     "month": "2025-12",
+     "ppsf": 4235
+    },
+    {
+     "month": "2026-01",
+     "ppsf": 4297
+    },
+    {
+     "month": "2026-02",
+     "ppsf": 4329
+    },
+    {
+     "month": "2026-03",
+     "ppsf": 4341
+    },
+    {
+     "month": "2026-04",
+     "ppsf": 4374
+    },
+    {
+     "month": "2026-05",
+     "ppsf": 4437
+    },
+    {
+     "month": "2026-06",
+     "ppsf": 4491
+    },
+    {
+     "month": "2026-07",
+     "ppsf": 4511
+    },
+    {
+     "month": "2026-08",
+     "ppsf": 4512
+    },
+    {
+     "month": "2026-09",
+     "ppsf": 4517
+    },
+    {
+     "month": "2026-10",
+     "ppsf": 4535
+    },
+    {
+     "month": "2026-11",
+     "ppsf": 4601
+    },
+    {
+     "month": "2026-12",
+     "ppsf": 4600
+    }
+   ]
+  },
+  "amenities": [
+   {
+    "type": "beach",
+    "name": {
+     "en": "Palm West Beach",
+     "ar": "بالم ويست بيتش"
+    },
+    "minutes": 6
+   },
+   {
+    "type": "mall",
+    "name": {
+     "en": "Nakheel Mall",
+     "ar": "نخيل مول"
+    },
+    "minutes": 7
+   },
+   {
+    "type": "leisure",
+    "name": {
+     "en": "Aquaventure, Atlantis",
+     "ar": "أكوافنتشر، أتلانتس"
+    },
+    "minutes": 10
+   },
+   {
+    "type": "metro",
+    "name": {
+     "en": "Palm Monorail",
+     "ar": "مونوريل النخلة"
+    },
+    "minutes": 7
+   },
+   {
+    "type": "airport",
+    "name": {
+     "en": "Dubai International Airport",
+     "ar": "مطار دبي الدولي"
+    },
+    "minutes": 33
+   }
+  ],
+  "riskNote": {
+   "en": "The buyer pool is smaller at this price level, so a resale can take longer.",
+   "ar": "عدد المشترين أقل عند هذا المستوى السعري، لذا قد تستغرق إعادة البيع وقتًا أطول."
+  }
+ },
+ {
+  "id": "dubai-hills",
+  "aliases": [
+   "dubai hills estate",
+   "dubai hills"
+  ],
+  "name": {
+   "en": "Dubai Hills Estate",
+   "ar": "دبي هيلز استيت"
+  },
+  "city": "dubai",
+  "avgPpsf": {
+   "apartment": 2350,
+   "villa": 2500
+  },
+  "rentalYieldPct": {
+   "apartment": 5.9,
+   "villa": 4.6
+  },
+  "nightlyRateByBeds": [
+   300,
+   420,
+   620,
+   900,
+   1400,
+   2200,
+   3200
+  ],
+  "occupancyPct": 67,
+  "serviceChargePerSqft": 17,
+  "growthAssumptionPct": 3.9,
+  "demandScore": 8.7,
+  "history": {
+   "apartment": [
+    {
+     "month": "2024-01",
+     "ppsf": 1816
+    },
+    {
+     "month": "2024-02",
+     "ppsf": 1818
+    },
+    {
+     "month": "2024-03",
+     "ppsf": 1829
+    },
+    {
+     "month": "2024-04",
+     "ppsf": 1844
+    },
+    {
+     "month": "2024-05",
+     "ppsf": 1862
+    },
+    {
+     "month": "2024-06",
+     "ppsf": 1855
+    },
+    {
+     "month": "2024-07",
+     "ppsf": 1873
+    },
+    {
+     "month": "2024-08",
+     "ppsf": 1918
+    },
+    {
+     "month": "2024-09",
+     "ppsf": 1902
+    },
+    {
+     "month": "2024-10",
+     "ppsf": 1924
+    },
+    {
+     "month": "2024-11",
+     "ppsf": 1952
+    },
+    {
+     "month": "2024-12",
+     "ppsf": 1986
+    },
+    {
+     "month": "2025-01",
+     "ppsf": 2001
+    },
+    {
+     "month": "2025-02",
+     "ppsf": 2018
+    },
+    {
+     "month": "2025-03",
+     "ppsf": 2009
+    },
+    {
+     "month": "2025-04",
+     "ppsf": 2031
+    },
+    {
+     "month": "2025-05",
+     "ppsf": 2062
+    },
+    {
+     "month": "2025-06",
+     "ppsf": 2073
+    },
+    {
+     "month": "2025-07",
+     "ppsf": 2069
+    },
+    {
+     "month": "2025-08",
+     "ppsf": 2101
+    },
+    {
+     "month": "2025-09",
+     "ppsf": 2095
+    },
+    {
+     "month": "2025-10",
+     "ppsf": 2117
+    },
+    {
+     "month": "2025-11",
+     "ppsf": 2143
+    },
+    {
+     "month": "2025-12",
+     "ppsf": 2143
+    },
+    {
+     "month": "2026-01",
+     "ppsf": 2154
+    },
+    {
+     "month": "2026-02",
+     "ppsf": 2180
+    },
+    {
+     "month": "2026-03",
+     "ppsf": 2181
+    },
+    {
+     "month": "2026-04",
+     "ppsf": 2185
+    },
+    {
+     "month": "2026-05",
+     "ppsf": 2240
+    },
+    {
+     "month": "2026-06",
+     "ppsf": 2255
+    },
+    {
+     "month": "2026-07",
+     "ppsf": 2273
+    },
+    {
+     "month": "2026-08",
+     "ppsf": 2265
+    },
+    {
+     "month": "2026-09",
+     "ppsf": 2316
+    },
+    {
+     "month": "2026-10",
+     "ppsf": 2308
+    },
+    {
+     "month": "2026-11",
+     "ppsf": 2365
+    },
+    {
+     "month": "2026-12",
+     "ppsf": 2350
+    }
+   ],
+   "villa": [
+    {
+     "month": "2024-01",
+     "ppsf": 1968
+    },
+    {
+     "month": "2024-02",
+     "ppsf": 1997
+    },
+    {
+     "month": "2024-03",
+     "ppsf": 2005
+    },
+    {
+     "month": "2024-04",
+     "ppsf": 2002
+    },
+    {
+     "month": "2024-05",
+     "ppsf": 2025
+    },
+    {
+     "month": "2024-06",
+     "ppsf": 2040
+    },
+    {
+     "month": "2024-07",
+     "ppsf": 2067
+    },
+    {
+     "month": "2024-08",
+     "ppsf": 2092
+    },
+    {
+     "month": "2024-09",
+     "ppsf": 2089
+    },
+    {
+     "month": "2024-10",
+     "ppsf": 2089
+    },
+    {
+     "month": "2024-11",
+     "ppsf": 2094
+    },
+    {
+     "month": "2024-12",
+     "ppsf": 2127
+    },
+    {
+     "month": "2025-01",
+     "ppsf": 2122
+    },
+    {
+     "month": "2025-02",
+     "ppsf": 2127
+    },
+    {
+     "month": "2025-03",
+     "ppsf": 2172
+    },
+    {
+     "month": "2025-04",
+     "ppsf": 2152
+    },
+    {
+     "month": "2025-05",
+     "ppsf": 2187
+    },
+    {
+     "month": "2025-06",
+     "ppsf": 2195
+    },
+    {
+     "month": "2025-07",
+     "ppsf": 2201
+    },
+    {
+     "month": "2025-08",
+     "ppsf": 2227
+    },
+    {
+     "month": "2025-09",
+     "ppsf": 2244
+    },
+    {
+     "month": "2025-10",
+     "ppsf": 2253
+    },
+    {
+     "month": "2025-11",
+     "ppsf": 2271
+    },
+    {
+     "month": "2025-12",
+     "ppsf": 2304
+    },
+    {
+     "month": "2026-01",
+     "ppsf": 2324
+    },
+    {
+     "month": "2026-02",
+     "ppsf": 2339
+    },
+    {
+     "month": "2026-03",
+     "ppsf": 2367
+    },
+    {
+     "month": "2026-04",
+     "ppsf": 2389
+    },
+    {
+     "month": "2026-05",
+     "ppsf": 2419
+    },
+    {
+     "month": "2026-06",
+     "ppsf": 2423
+    },
+    {
+     "month": "2026-07",
+     "ppsf": 2438
+    },
+    {
+     "month": "2026-08",
+     "ppsf": 2439
+    },
+    {
+     "month": "2026-09",
+     "ppsf": 2464
+    },
+    {
+     "month": "2026-10",
+     "ppsf": 2452
+    },
+    {
+     "month": "2026-11",
+     "ppsf": 2496
+    },
+    {
+     "month": "2026-12",
+     "ppsf": 2500
+    }
+   ]
+  },
+  "amenities": [
+   {
+    "type": "mall",
+    "name": {
+     "en": "Dubai Hills Mall",
+     "ar": "دبي هيلز مول"
+    },
+    "minutes": 5
+   },
+   {
+    "type": "park",
+    "name": {
+     "en": "Dubai Hills Park",
+     "ar": "دبي هيلز بارك"
+    },
+    "minutes": 4
+   },
+   {
+    "type": "golf",
+    "name": {
+     "en": "Dubai Hills Golf Club",
+     "ar": "نادي دبي هيلز للجولف"
+    },
+    "minutes": 5
+   },
+   {
+    "type": "school",
+    "name": {
+     "en": "GEMS Wellington Academy – Al Khail",
+     "ar": "أكاديمية جيمس ولينغتون – الخيل"
+    },
+    "minutes": 8
+   },
+   {
+    "type": "hospital",
+    "name": {
+     "en": "King's College Hospital Dubai",
+     "ar": "مستشفى كينغز كوليدج دبي"
+    },
+    "minutes": 6
+   },
+   {
+    "type": "airport",
+    "name": {
+     "en": "Dubai International Airport",
+     "ar": "مطار دبي الدولي"
+    },
+    "minutes": 24
+   }
+  ],
+  "riskNote": {
+   "en": "The area suits families more than tourists, so holiday-home occupancy may trail the coast.",
+   "ar": "تناسب المنطقة العائلات أكثر من السياح، لذا قد يقل إشغال بيوت العطلات عن المناطق الساحلية."
+  }
+ }
+]

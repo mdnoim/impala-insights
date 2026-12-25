@@ -1,0 +1,626 @@
+[
+ {
+  "id": "imp-s01",
+  "source": "sample",
+  "title": {
+   "en": "Canal-view two bedroom",
+   "ar": "شقة بغرفتين وإطلالة على القناة"
+  },
+  "areaId": "al-reem",
+  "areaLabel": {
+   "en": "Al Reem Island",
+   "ar": "جزيرة الريم"
+  },
+  "city": "abu-dhabi",
+  "type": "apartment",
+  "beds": 2,
+  "baths": 3,
+  "sqft": 1240,
+  "priceAed": 1860000,
+  "yearBuilt": 2019,
+  "photos": [
+   "/photos/living-8.jpg",
+   "/photos/dining-1.jpg",
+   "/photos/bedroom-1.jpg",
+   "/photos/kitchen-1.jpg"
+  ]
+ },
+ {
+  "id": "imp-s02",
+  "source": "sample",
+  "title": {
+   "en": "Bright one bedroom near the park",
+   "ar": "شقة مشرقة بغرفة نوم قرب الحديقة"
+  },
+  "areaId": "al-reem",
+  "areaLabel": {
+   "en": "Al Reem Island",
+   "ar": "جزيرة الريم"
+  },
+  "city": "abu-dhabi",
+  "type": "apartment",
+  "beds": 1,
+  "baths": 2,
+  "sqft": 810,
+  "priceAed": 1375000,
+  "yearBuilt": 2021,
+  "photos": [
+   "/photos/living-1.jpg",
+   "/photos/kitchen-1.jpg",
+   "/photos/bedroom-2.jpg",
+   "/photos/bath-1.jpg"
+  ]
+ },
+ {
+  "id": "imp-s03",
+  "source": "sample",
+  "title": {
+   "en": "Corner townhouse with garden",
+   "ar": "تاون هاوس زاوية مع حديقة"
+  },
+  "areaId": "yas",
+  "areaLabel": {
+   "en": "Yas Island",
+   "ar": "جزيرة ياس"
+  },
+  "city": "abu-dhabi",
+  "type": "townhouse",
+  "beds": 3,
+  "baths": 4,
+  "sqft": 2350,
+  "priceAed": 3950000,
+  "yearBuilt": 2020,
+  "photos": [
+   "/photos/villa-5.jpg",
+   "/photos/living-9.jpg",
+   "/photos/dining-1.jpg",
+   "/photos/bedroom-1.jpg"
+  ]
+ },
+ {
+  "id": "imp-s04",
+  "source": "sample",
+  "title": {
+   "en": "One bedroom by the golf links",
+   "ar": "شقة بغرفة نوم قرب ملعب الجولف"
+  },
+  "areaId": "yas",
+  "areaLabel": {
+   "en": "Yas Island",
+   "ar": "جزيرة ياس"
+  },
+  "city": "abu-dhabi",
+  "type": "apartment",
+  "beds": 1,
+  "baths": 2,
+  "sqft": 790,
+  "priceAed": 1545000,
+  "yearBuilt": 2022,
+  "photos": [
+   "/photos/living-3.jpg",
+   "/photos/bedroom-1.jpg",
+   "/photos/kitchen-1.jpg",
+   "/photos/bath-1.jpg"
+  ]
+ },
+ {
+  "id": "imp-s05",
+  "source": "sample",
+  "title": {
+   "en": "Beach-side family villa",
+   "ar": "فيلا عائلية قرب الشاطئ"
+  },
+  "areaId": "saadiyat",
+  "areaLabel": {
+   "en": "Saadiyat Island",
+   "ar": "جزيرة السعديات"
+  },
+  "city": "abu-dhabi",
+  "type": "villa",
+  "beds": 5,
+  "baths": 6,
+  "sqft": 6100,
+  "priceAed": 13250000,
+  "yearBuilt": 2018,
+  "photos": [
+   "/photos/villa-9.jpg",
+   "/photos/living-8.jpg",
+   "/photos/dining-1.jpg",
+   "/photos/bedroom-2.jpg"
+  ]
+ },
+ {
+  "id": "imp-s06",
+  "source": "sample",
+  "title": {
+   "en": "Cultural district two bedroom",
+   "ar": "شقة بغرفتين في المنطقة الثقافية"
+  },
+  "areaId": "saadiyat",
+  "areaLabel": {
+   "en": "Saadiyat Island",
+   "ar": "جزيرة السعديات"
+  },
+  "city": "abu-dhabi",
+  "type": "apartment",
+  "beds": 2,
+  "baths": 3,
+  "sqft": 1390,
+  "priceAed": 3765000,
+  "yearBuilt": 2023,
+  "photos": [
+   "/photos/living-7.jpg",
+   "/photos/dining-1.jpg",
+   "/photos/bedroom-2.jpg",
+   "/photos/bath-1.jpg"
+  ]
+ },
+ {
+  "id": "imp-s07",
+  "source": "sample",
+  "title": {
+   "en": "Island villa with pool",
+   "ar": "فيلا على الجزيرة مع مسبح"
+  },
+  "areaId": "hudayriyat",
+  "areaLabel": {
+   "en": "Al Hudayriyat Island",
+   "ar": "جزيرة الحديريات"
+  },
+  "city": "abu-dhabi",
+  "type": "villa",
+  "beds": 4,
+  "baths": 5,
+  "sqft": 4650,
+  "priceAed": 5850000,
+  "yearBuilt": 2025,
+  "photos": [
+   "/photos/villa-8.jpg",
+   "/photos/living-9.jpg",
+   "/photos/bedroom-1.jpg",
+   "/photos/kitchen-1.jpg"
+  ]
+ },
+ {
+  "id": "imp-s08",
+  "source": "sample",
+  "title": {
+   "en": "Sea-breeze two bedroom",
+   "ar": "شقة بغرفتين قرب البحر"
+  },
+  "areaId": "hudayriyat",
+  "areaLabel": {
+   "en": "Al Hudayriyat Island",
+   "ar": "جزيرة الحديريات"
+  },
+  "city": "abu-dhabi",
+  "type": "apartment",
+  "beds": 2,
+  "baths": 2,
+  "sqft": 1180,
+  "priceAed": 2615000,
+  "yearBuilt": 2025,
+  "photos": [
+   "/photos/living-4.jpg",
+   "/photos/kitchen-1.jpg",
+   "/photos/bedroom-1.jpg",
+   "/photos/bath-1.jpg"
+  ]
+ },
+ {
+  "id": "imp-s09",
+  "source": "sample",
+  "title": {
+   "en": "Smart studio for first buyers",
+   "ar": "استوديو ذكي للمشتري الأول"
+  },
+  "areaId": "masdar",
+  "areaLabel": {
+   "en": "Masdar City",
+   "ar": "مدينة مصدر"
+  },
+  "city": "abu-dhabi",
+  "type": "apartment",
+  "beds": 0,
+  "baths": 1,
+  "sqft": 470,
+  "priceAed": 640000,
+  "yearBuilt": 2022,
+  "photos": [
+   "/photos/living-6.jpg",
+   "/photos/kitchen-1.jpg",
+   "/photos/bath-1.jpg",
+   "/photos/living-1.jpg"
+  ]
+ },
+ {
+  "id": "imp-s10",
+  "source": "sample",
+  "title": {
+   "en": "Low-energy two bedroom",
+   "ar": "شقة بغرفتين موفرة للطاقة"
+  },
+  "areaId": "masdar",
+  "areaLabel": {
+   "en": "Masdar City",
+   "ar": "مدينة مصدر"
+  },
+  "city": "abu-dhabi",
+  "type": "apartment",
+  "beds": 2,
+  "baths": 2,
+  "sqft": 1090,
+  "priceAed": 1580000,
+  "yearBuilt": 2021,
+  "photos": [
+   "/photos/living-5.jpg",
+   "/photos/bedroom-2.jpg",
+   "/photos/kitchen-1.jpg",
+   "/photos/bath-1.jpg"
+  ]
+ },
+ {
+  "id": "imp-s11",
+  "source": "sample",
+  "title": {
+   "en": "Waterfront three bedroom",
+   "ar": "شقة بثلاث غرف على الواجهة المائية"
+  },
+  "areaId": "al-raha",
+  "areaLabel": {
+   "en": "Al Raha Beach",
+   "ar": "شاطئ الراحة"
+  },
+  "city": "abu-dhabi",
+  "type": "apartment",
+  "beds": 3,
+  "baths": 4,
+  "sqft": 2050,
+  "priceAed": 2955000,
+  "yearBuilt": 2014,
+  "photos": [
+   "/photos/living-4.jpg",
+   "/photos/dining-1.jpg",
+   "/photos/bedroom-1.jpg",
+   "/photos/bath-1.jpg"
+  ]
+ },
+ {
+  "id": "imp-s12",
+  "source": "sample",
+  "title": {
+   "en": "Canal townhouse with mooring",
+   "ar": "تاون هاوس على القناة"
+  },
+  "areaId": "al-raha",
+  "areaLabel": {
+   "en": "Al Raha Beach",
+   "ar": "شاطئ الراحة"
+  },
+  "city": "abu-dhabi",
+  "type": "townhouse",
+  "beds": 4,
+  "baths": 5,
+  "sqft": 3300,
+  "priceAed": 5350000,
+  "yearBuilt": 2016,
+  "photos": [
+   "/photos/villa-1.jpg",
+   "/photos/living-9.jpg",
+   "/photos/bedroom-2.jpg",
+   "/photos/kitchen-1.jpg"
+  ]
+ },
+ {
+  "id": "imp-s13",
+  "source": "sample",
+  "title": {
+   "en": "Marina Walk one bedroom",
+   "ar": "شقة بغرفة نوم على مارينا ووك"
+  },
+  "areaId": "dubai-marina",
+  "areaLabel": {
+   "en": "Dubai Marina",
+   "ar": "دبي مارينا"
+  },
+  "city": "dubai",
+  "type": "apartment",
+  "beds": 1,
+  "baths": 2,
+  "sqft": 830,
+  "priceAed": 1625000,
+  "yearBuilt": 2017,
+  "photos": [
+   "/photos/living-5.jpg",
+   "/photos/bedroom-1.jpg",
+   "/photos/kitchen-1.jpg",
+   "/photos/bath-1.jpg"
+  ]
+ },
+ {
+  "id": "imp-s14",
+  "source": "sample",
+  "title": {
+   "en": "High-floor two bedroom",
+   "ar": "شقة بغرفتين في طابق مرتفع"
+  },
+  "areaId": "dubai-marina",
+  "areaLabel": {
+   "en": "Dubai Marina",
+   "ar": "دبي مارينا"
+  },
+  "city": "dubai",
+  "type": "apartment",
+  "beds": 2,
+  "baths": 3,
+  "sqft": 1360,
+  "priceAed": 3085000,
+  "yearBuilt": 2019,
+  "photos": [
+   "/photos/living-9.jpg",
+   "/photos/living-8.jpg",
+   "/photos/bedroom-2.jpg",
+   "/photos/bath-1.jpg"
+  ]
+ },
+ {
+  "id": "imp-s15",
+  "source": "sample",
+  "title": {
+   "en": "Boulevard one bedroom",
+   "ar": "شقة بغرفة نوم على البوليفارد"
+  },
+  "areaId": "downtown",
+  "areaLabel": {
+   "en": "Downtown Dubai",
+   "ar": "وسط مدينة دبي"
+  },
+  "city": "dubai",
+  "type": "apartment",
+  "beds": 1,
+  "baths": 2,
+  "sqft": 870,
+  "priceAed": 2515000,
+  "yearBuilt": 2018,
+  "photos": [
+   "/photos/khalifa.jpg",
+   "/photos/living-7.jpg",
+   "/photos/bedroom-2.jpg",
+   "/photos/kitchen-1.jpg"
+  ]
+ },
+ {
+  "id": "imp-s16",
+  "source": "sample",
+  "title": {
+   "en": "Skyline three bedroom",
+   "ar": "شقة بثلاث غرف وإطلالة على الأفق"
+  },
+  "areaId": "downtown",
+  "areaLabel": {
+   "en": "Downtown Dubai",
+   "ar": "وسط مدينة دبي"
+  },
+  "city": "dubai",
+  "type": "apartment",
+  "beds": 3,
+  "baths": 4,
+  "sqft": 2010,
+  "priceAed": 6350000,
+  "yearBuilt": 2021,
+  "photos": [
+   "/photos/tower-2.jpg",
+   "/photos/living-8.jpg",
+   "/photos/dining-1.jpg",
+   "/photos/bedroom-1.jpg"
+  ]
+ },
+ {
+  "id": "imp-s17",
+  "source": "sample",
+  "title": {
+   "en": "Value one bedroom with balcony",
+   "ar": "شقة بغرفة نوم وشرفة بسعر مناسب"
+  },
+  "areaId": "jvc",
+  "areaLabel": {
+   "en": "Jumeirah Village Circle",
+   "ar": "قرية جميرا الدائرية"
+  },
+  "city": "dubai",
+  "type": "apartment",
+  "beds": 1,
+  "baths": 2,
+  "sqft": 760,
+  "priceAed": 945000,
+  "yearBuilt": 2022,
+  "photos": [
+   "/photos/living-2.jpg",
+   "/photos/bedroom-1.jpg",
+   "/photos/kitchen-1.jpg",
+   "/photos/bath-1.jpg"
+  ]
+ },
+ {
+  "id": "imp-s18",
+  "source": "sample",
+  "title": {
+   "en": "Quiet-street townhouse",
+   "ar": "تاون هاوس في شارع هادئ"
+  },
+  "areaId": "jvc",
+  "areaLabel": {
+   "en": "Jumeirah Village Circle",
+   "ar": "قرية جميرا الدائرية"
+  },
+  "city": "dubai",
+  "type": "townhouse",
+  "beds": 4,
+  "baths": 5,
+  "sqft": 3150,
+  "priceAed": 3440000,
+  "yearBuilt": 2017,
+  "photos": [
+   "/photos/villa-6.jpg",
+   "/photos/living-2.jpg",
+   "/photos/dining-1.jpg",
+   "/photos/bedroom-2.jpg"
+  ]
+ },
+ {
+  "id": "imp-s19",
+  "source": "sample",
+  "title": {
+   "en": "Canal-side studio",
+   "ar": "استوديو على القناة"
+  },
+  "areaId": "business-bay",
+  "areaLabel": {
+   "en": "Business Bay",
+   "ar": "الخليج التجاري"
+  },
+  "city": "dubai",
+  "type": "apartment",
+  "beds": 0,
+  "baths": 1,
+  "sqft": 460,
+  "priceAed": 1000000,
+  "yearBuilt": 2020,
+  "photos": [
+   "/photos/tower-1.jpg",
+   "/photos/living-6.jpg",
+   "/photos/kitchen-1.jpg",
+   "/photos/bath-1.jpg"
+  ]
+ },
+ {
+  "id": "imp-s20",
+  "source": "sample",
+  "title": {
+   "en": "Two bedroom close to DIFC",
+   "ar": "شقة بغرفتين قرب المركز المالي"
+  },
+  "areaId": "business-bay",
+  "areaLabel": {
+   "en": "Business Bay",
+   "ar": "الخليج التجاري"
+  },
+  "city": "dubai",
+  "type": "apartment",
+  "beds": 2,
+  "baths": 3,
+  "sqft": 1290,
+  "priceAed": 2660000,
+  "yearBuilt": 2021,
+  "photos": [
+   "/photos/dubai-skyline.jpg",
+   "/photos/living-1.jpg",
+   "/photos/bedroom-1.jpg",
+   "/photos/kitchen-1.jpg"
+  ]
+ },
+ {
+  "id": "imp-s21",
+  "source": "sample",
+  "title": {
+   "en": "Frond villa with private beach",
+   "ar": "فيلا على السعفة مع شاطئ خاص"
+  },
+  "areaId": "palm",
+  "areaLabel": {
+   "en": "Palm Jumeirah",
+   "ar": "نخلة جميرا"
+  },
+  "city": "dubai",
+  "type": "villa",
+  "beds": 5,
+  "baths": 6,
+  "sqft": 5400,
+  "priceAed": 25600000,
+  "yearBuilt": 2012,
+  "photos": [
+   "/photos/villa-10.jpg",
+   "/photos/living-8.jpg",
+   "/photos/dining-1.jpg",
+   "/photos/bedroom-1.jpg"
+  ]
+ },
+ {
+  "id": "imp-s22",
+  "source": "sample",
+  "title": {
+   "en": "Shoreline two bedroom",
+   "ar": "شقة بغرفتين على الشاطئ"
+  },
+  "areaId": "palm",
+  "areaLabel": {
+   "en": "Palm Jumeirah",
+   "ar": "نخلة جميرا"
+  },
+  "city": "dubai",
+  "type": "apartment",
+  "beds": 2,
+  "baths": 3,
+  "sqft": 1480,
+  "priceAed": 4900000,
+  "yearBuilt": 2015,
+  "photos": [
+   "/photos/living-4.jpg",
+   "/photos/bedroom-2.jpg",
+   "/photos/dining-1.jpg",
+   "/photos/bath-1.jpg"
+  ]
+ },
+ {
+  "id": "imp-s23",
+  "source": "sample",
+  "title": {
+   "en": "Parkside four bedroom villa",
+   "ar": "فيلا بأربع غرف قرب الحديقة"
+  },
+  "areaId": "dubai-hills",
+  "areaLabel": {
+   "en": "Dubai Hills Estate",
+   "ar": "دبي هيلز استيت"
+  },
+  "city": "dubai",
+  "type": "villa",
+  "beds": 4,
+  "baths": 5,
+  "sqft": 3900,
+  "priceAed": 9150000,
+  "yearBuilt": 2020,
+  "photos": [
+   "/photos/villa-4.jpg",
+   "/photos/living-9.jpg",
+   "/photos/kitchen-1.jpg",
+   "/photos/bedroom-1.jpg"
+  ]
+ },
+ {
+  "id": "imp-s24",
+  "source": "sample",
+  "title": {
+   "en": "One bedroom beside the mall",
+   "ar": "شقة بغرفة نوم بجوار المول"
+  },
+  "areaId": "dubai-hills",
+  "areaLabel": {
+   "en": "Dubai Hills Estate",
+   "ar": "دبي هيلز استيت"
+  },
+  "city": "dubai",
+  "type": "apartment",
+  "beds": 1,
+  "baths": 1,
+  "sqft": 720,
+  "priceAed": 1775000,
+  "yearBuilt": 2023,
+  "photos": [
+   "/photos/living-3.jpg",
+   "/photos/bedroom-1.jpg",
+   "/photos/kitchen-1.jpg",
+   "/photos/bath-1.jpg"
+  ]
+ }
+]
